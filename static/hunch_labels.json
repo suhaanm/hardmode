@@ -1,0 +1,10002 @@
+[
+{
+"problem_id": "test/algebra/1034",
+"subject": "algebra",
+"level": 1,
+"answer": 10,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 255.5,
+"split": "val"
+},
+{
+"problem_id": "test/algebra/1075",
+"subject": "algebra",
+"level": 3,
+"answer": 19,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 387.5,
+"split": "test"
+},
+{
+"problem_id": "test/algebra/1079",
+"subject": "algebra",
+"level": 1,
+"answer": 5000,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 224.75,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/1083",
+"subject": "algebra",
+"level": 2,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 319.5,
+"split": "test"
+},
+{
+"problem_id": "test/algebra/1085",
+"subject": "algebra",
+"level": 3,
+"answer": 11,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 226.5,
+"split": "val"
+},
+{
+"problem_id": "test/algebra/1088",
+"subject": "algebra",
+"level": 5,
+"answer": -2,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 678.5,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/1098",
+"subject": "algebra",
+"level": 4,
+"answer": 22,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 355.75,
+"split": "val"
+},
+{
+"problem_id": "test/algebra/1101",
+"subject": "algebra",
+"level": 4,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 282.5,
+"split": "test"
+},
+{
+"problem_id": "test/algebra/111",
+"subject": "algebra",
+"level": 3,
+"answer": -6,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 334.0,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/1110",
+"subject": "algebra",
+"level": 2,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 201.0,
+"split": "val"
+},
+{
+"problem_id": "test/algebra/1123",
+"subject": "algebra",
+"level": 1,
+"answer": 18,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 282.25,
+"split": "val"
+},
+{
+"problem_id": "test/algebra/1141",
+"subject": "algebra",
+"level": 2,
+"answer": 41,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 746.25,
+"split": "test"
+},
+{
+"problem_id": "test/algebra/1146",
+"subject": "algebra",
+"level": 1,
+"answer": 78,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 261.75,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/115",
+"subject": "algebra",
+"level": 2,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 308.0,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/1157",
+"subject": "algebra",
+"level": 5,
+"answer": 14,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 605.0,
+"split": "val"
+},
+{
+"problem_id": "test/algebra/1161",
+"subject": "algebra",
+"level": 5,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 532.0,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/1163",
+"subject": "algebra",
+"level": 4,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 377.5,
+"split": "test"
+},
+{
+"problem_id": "test/algebra/1174",
+"subject": "algebra",
+"level": 1,
+"answer": 16,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 327.0,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/1185",
+"subject": "algebra",
+"level": 3,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 300.75,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/136",
+"subject": "algebra",
+"level": 5,
+"answer": 11,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 422.75,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/151",
+"subject": "algebra",
+"level": 5,
+"answer": -1,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 782.5,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/187",
+"subject": "algebra",
+"level": 2,
+"answer": 75,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 345.5,
+"split": "test"
+},
+{
+"problem_id": "test/algebra/202",
+"subject": "algebra",
+"level": 2,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 283.75,
+"split": "test"
+},
+{
+"problem_id": "test/algebra/204",
+"subject": "algebra",
+"level": 2,
+"answer": 8,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 226.75,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/206",
+"subject": "algebra",
+"level": 2,
+"answer": 625,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 477.25,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/207",
+"subject": "algebra",
+"level": 1,
+"answer": 16,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 563.0,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/220",
+"subject": "algebra",
+"level": 4,
+"answer": 7,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 751.25,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/225",
+"subject": "algebra",
+"level": 4,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 786.25,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/260",
+"subject": "algebra",
+"level": 3,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 657.75,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/266",
+"subject": "algebra",
+"level": 5,
+"answer": 26,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 558.75,
+"split": "test"
+},
+{
+"problem_id": "test/algebra/28",
+"subject": "algebra",
+"level": 5,
+"answer": 5,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 317.75,
+"split": "test"
+},
+{
+"problem_id": "test/algebra/284",
+"subject": "algebra",
+"level": 5,
+"answer": 7,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 392.0,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/302",
+"subject": "algebra",
+"level": 3,
+"answer": 9,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 692.0,
+"split": "val"
+},
+{
+"problem_id": "test/algebra/317",
+"subject": "algebra",
+"level": 1,
+"answer": 0,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 348.5,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/330",
+"subject": "algebra",
+"level": 3,
+"answer": 800000,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 414.75,
+"split": "val"
+},
+{
+"problem_id": "test/algebra/332",
+"subject": "algebra",
+"level": 1,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 390.75,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/338",
+"subject": "algebra",
+"level": 4,
+"answer": 5,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 325.25,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/344",
+"subject": "algebra",
+"level": 3,
+"answer": 10,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 461.75,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/354",
+"subject": "algebra",
+"level": 5,
+"answer": -15,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 462.0,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/368",
+"subject": "algebra",
+"level": 2,
+"answer": 27,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 307.0,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/388",
+"subject": "algebra",
+"level": 3,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 519.75,
+"split": "test"
+},
+{
+"problem_id": "test/algebra/390",
+"subject": "algebra",
+"level": 5,
+"answer": 22,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 981.75,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/402",
+"subject": "algebra",
+"level": 2,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 292.5,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/41",
+"subject": "algebra",
+"level": 2,
+"answer": 0,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 212.25,
+"split": "val"
+},
+{
+"problem_id": "test/algebra/413",
+"subject": "algebra",
+"level": 3,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 412.5,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/414",
+"subject": "algebra",
+"level": 3,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 541.75,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/418",
+"subject": "algebra",
+"level": 1,
+"answer": 108,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 170.5,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/422",
+"subject": "algebra",
+"level": 3,
+"answer": 2500,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 593.5,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/427",
+"subject": "algebra",
+"level": 5,
+"answer": 21,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 765.5,
+"split": "val"
+},
+{
+"problem_id": "test/algebra/441",
+"subject": "algebra",
+"level": 3,
+"answer": 12,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 504.75,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/452",
+"subject": "algebra",
+"level": 1,
+"answer": 1600,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 319.75,
+"split": "val"
+},
+{
+"problem_id": "test/algebra/459",
+"subject": "algebra",
+"level": 2,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 316.25,
+"split": "test"
+},
+{
+"problem_id": "test/algebra/471",
+"subject": "algebra",
+"level": 1,
+"answer": 15,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 437.5,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/472",
+"subject": "algebra",
+"level": 1,
+"answer": 1120,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 225.25,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/473",
+"subject": "algebra",
+"level": 1,
+"answer": 16,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 275.75,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/499",
+"subject": "algebra",
+"level": 3,
+"answer": 7,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 384.75,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/538",
+"subject": "algebra",
+"level": 3,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 317.5,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/541",
+"subject": "algebra",
+"level": 5,
+"answer": 54,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 958.5,
+"split": "test"
+},
+{
+"problem_id": "test/algebra/549",
+"subject": "algebra",
+"level": 5,
+"answer": 18,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 890.25,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/561",
+"subject": "algebra",
+"level": 5,
+"answer": 51,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 319.75,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/562",
+"subject": "algebra",
+"level": 4,
+"answer": 19,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 537.5,
+"split": "val"
+},
+{
+"problem_id": "test/algebra/583",
+"subject": "algebra",
+"level": 1,
+"answer": 24,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 277.5,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/59",
+"subject": "algebra",
+"level": 3,
+"answer": 20,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 328.5,
+"split": "val"
+},
+{
+"problem_id": "test/algebra/610",
+"subject": "algebra",
+"level": 3,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 321.0,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/618",
+"subject": "algebra",
+"level": 1,
+"answer": 5,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 383.25,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/622",
+"subject": "algebra",
+"level": 5,
+"answer": 0,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 762.0,
+"split": "val"
+},
+{
+"problem_id": "test/algebra/629",
+"subject": "algebra",
+"level": 1,
+"answer": 13,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 211.5,
+"split": "test"
+},
+{
+"problem_id": "test/algebra/633",
+"subject": "algebra",
+"level": 3,
+"answer": -10,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 426.75,
+"split": "val"
+},
+{
+"problem_id": "test/algebra/639",
+"subject": "algebra",
+"level": 5,
+"answer": -9,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 342.75,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/64",
+"subject": "algebra",
+"level": 1,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 306.5,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/665",
+"subject": "algebra",
+"level": 5,
+"answer": 21,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 828.25,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/679",
+"subject": "algebra",
+"level": 4,
+"answer": 194,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 413.25,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/70",
+"subject": "algebra",
+"level": 1,
+"answer": 8,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 288.75,
+"split": "val"
+},
+{
+"problem_id": "test/algebra/713",
+"subject": "algebra",
+"level": 1,
+"answer": 720,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 261.5,
+"split": "test"
+},
+{
+"problem_id": "test/algebra/714",
+"subject": "algebra",
+"level": 5,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 600.0,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/72",
+"subject": "algebra",
+"level": 2,
+"answer": 24,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 303.5,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/730",
+"subject": "algebra",
+"level": 5,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 835.75,
+"split": "test"
+},
+{
+"problem_id": "test/algebra/763",
+"subject": "algebra",
+"level": 2,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 461.25,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/812",
+"subject": "algebra",
+"level": 5,
+"answer": 104,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 814.25,
+"split": "test"
+},
+{
+"problem_id": "test/algebra/815",
+"subject": "algebra",
+"level": 4,
+"answer": 25,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 496.75,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/822",
+"subject": "algebra",
+"level": 5,
+"answer": 208,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 881.75,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/828",
+"subject": "algebra",
+"level": 4,
+"answer": 53,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 360.5,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/831",
+"subject": "algebra",
+"level": 2,
+"answer": 16,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 214.5,
+"split": "val"
+},
+{
+"problem_id": "test/algebra/837",
+"subject": "algebra",
+"level": 5,
+"answer": -42,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 411.25,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/839",
+"subject": "algebra",
+"level": 5,
+"answer": 8,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 797.0,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/84",
+"subject": "algebra",
+"level": 1,
+"answer": 26,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 317.0,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/841",
+"subject": "algebra",
+"level": 5,
+"answer": -18,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 446.25,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/845",
+"subject": "algebra",
+"level": 2,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 498.0,
+"split": "test"
+},
+{
+"problem_id": "test/algebra/853",
+"subject": "algebra",
+"level": 5,
+"answer": 20,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 583.5,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/881",
+"subject": "algebra",
+"level": 5,
+"answer": 20,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 598.5,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/887",
+"subject": "algebra",
+"level": 1,
+"answer": 8281,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 237.5,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/890",
+"subject": "algebra",
+"level": 4,
+"answer": 72,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 267.75,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/891",
+"subject": "algebra",
+"level": 5,
+"answer": 10455,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 622.0,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/909",
+"subject": "algebra",
+"level": 3,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 413.75,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/91",
+"subject": "algebra",
+"level": 5,
+"answer": 161,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 1024.0,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/927",
+"subject": "algebra",
+"level": 5,
+"answer": -128,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 407.25,
+"split": "test"
+},
+{
+"problem_id": "test/algebra/935",
+"subject": "algebra",
+"level": 4,
+"answer": 12,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 914.25,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/937",
+"subject": "algebra",
+"level": 3,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 442.75,
+"split": "val"
+},
+{
+"problem_id": "test/algebra/953",
+"subject": "algebra",
+"level": 3,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 327.75,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/959",
+"subject": "algebra",
+"level": 3,
+"answer": 11,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 374.25,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/969",
+"subject": "algebra",
+"level": 4,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 550.0,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/974",
+"subject": "algebra",
+"level": 4,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 438.0,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/975",
+"subject": "algebra",
+"level": 2,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 300.25,
+"split": "val"
+},
+{
+"problem_id": "test/algebra/984",
+"subject": "algebra",
+"level": 2,
+"answer": 13,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 790.5,
+"split": "train"
+},
+{
+"problem_id": "test/algebra/993",
+"subject": "algebra",
+"level": 2,
+"answer": 1056,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 566.5,
+"split": "test"
+},
+{
+"problem_id": "test/counting_and_probability/100",
+"subject": "counting_and_probability",
+"level": 2,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 341.75,
+"split": "train"
+},
+{
+"problem_id": "test/counting_and_probability/116",
+"subject": "counting_and_probability",
+"level": 3,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 559.25,
+"split": "train"
+},
+{
+"problem_id": "test/counting_and_probability/126",
+"subject": "counting_and_probability",
+"level": 5,
+"answer": 50,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 347.0,
+"split": "train"
+},
+{
+"problem_id": "test/counting_and_probability/135",
+"subject": "counting_and_probability",
+"level": 4,
+"answer": 63,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 598.0,
+"split": "test"
+},
+{
+"problem_id": "test/counting_and_probability/136",
+"subject": "counting_and_probability",
+"level": 3,
+"answer": 650,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 266.5,
+"split": "train"
+},
+{
+"problem_id": "test/counting_and_probability/151",
+"subject": "counting_and_probability",
+"level": 3,
+"answer": 126,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 440.25,
+"split": "test"
+},
+{
+"problem_id": "test/counting_and_probability/165",
+"subject": "counting_and_probability",
+"level": 4,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 649.5,
+"split": "train"
+},
+{
+"problem_id": "test/counting_and_probability/170",
+"subject": "counting_and_probability",
+"level": 3,
+"answer": 24,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 201.5,
+"split": "train"
+},
+{
+"problem_id": "test/counting_and_probability/174",
+"subject": "counting_and_probability",
+"level": 4,
+"answer": 840,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 360.0,
+"split": "test"
+},
+{
+"problem_id": "test/counting_and_probability/176",
+"subject": "counting_and_probability",
+"level": 3,
+"answer": 12,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 368.25,
+"split": "val"
+},
+{
+"problem_id": "test/counting_and_probability/178",
+"subject": "counting_and_probability",
+"level": 4,
+"answer": 97,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 661.25,
+"split": "test"
+},
+{
+"problem_id": "test/counting_and_probability/179",
+"subject": "counting_and_probability",
+"level": 1,
+"answer": 52,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 204.5,
+"split": "train"
+},
+{
+"problem_id": "test/counting_and_probability/195",
+"subject": "counting_and_probability",
+"level": 2,
+"answer": 45,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 525.5,
+"split": "train"
+},
+{
+"problem_id": "test/counting_and_probability/205",
+"subject": "counting_and_probability",
+"level": 4,
+"answer": 30,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 592.25,
+"split": "train"
+},
+{
+"problem_id": "test/counting_and_probability/209",
+"subject": "counting_and_probability",
+"level": 5,
+"answer": 28,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 447.5,
+"split": "train"
+},
+{
+"problem_id": "test/counting_and_probability/221",
+"subject": "counting_and_probability",
+"level": 1,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 365.25,
+"split": "train"
+},
+{
+"problem_id": "test/counting_and_probability/236",
+"subject": "counting_and_probability",
+"level": 3,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 616.25,
+"split": "train"
+},
+{
+"problem_id": "test/counting_and_probability/257",
+"subject": "counting_and_probability",
+"level": 5,
+"answer": 70,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 428.75,
+"split": "train"
+},
+{
+"problem_id": "test/counting_and_probability/267",
+"subject": "counting_and_probability",
+"level": 1,
+"answer": 306,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 385.75,
+"split": "train"
+},
+{
+"problem_id": "test/counting_and_probability/295",
+"subject": "counting_and_probability",
+"level": 2,
+"answer": 1275,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 268.75,
+"split": "train"
+},
+{
+"problem_id": "test/counting_and_probability/318",
+"subject": "counting_and_probability",
+"level": 2,
+"answer": 50,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 739.25,
+"split": "test"
+},
+{
+"problem_id": "test/counting_and_probability/323",
+"subject": "counting_and_probability",
+"level": 1,
+"answer": 120,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 517.25,
+"split": "train"
+},
+{
+"problem_id": "test/counting_and_probability/365",
+"subject": "counting_and_probability",
+"level": 1,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 328.25,
+"split": "train"
+},
+{
+"problem_id": "test/counting_and_probability/375",
+"subject": "counting_and_probability",
+"level": 1,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 335.25,
+"split": "train"
+},
+{
+"problem_id": "test/counting_and_probability/388",
+"subject": "counting_and_probability",
+"level": 2,
+"answer": 105,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 387.25,
+"split": "test"
+},
+{
+"problem_id": "test/counting_and_probability/435",
+"subject": "counting_and_probability",
+"level": 2,
+"answer": 16,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 311.0,
+"split": "val"
+},
+{
+"problem_id": "test/counting_and_probability/45",
+"subject": "counting_and_probability",
+"level": 4,
+"answer": 20,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 817.0,
+"split": "test"
+},
+{
+"problem_id": "test/counting_and_probability/62",
+"subject": "counting_and_probability",
+"level": 3,
+"answer": 5,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 372.25,
+"split": "val"
+},
+{
+"problem_id": "test/counting_and_probability/68",
+"subject": "counting_and_probability",
+"level": 2,
+"answer": 120,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 404.25,
+"split": "train"
+},
+{
+"problem_id": "test/counting_and_probability/69",
+"subject": "counting_and_probability",
+"level": 3,
+"answer": 864000,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 504.25,
+"split": "test"
+},
+{
+"problem_id": "test/counting_and_probability/80",
+"subject": "counting_and_probability",
+"level": 5,
+"answer": 39,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 761.75,
+"split": "test"
+},
+{
+"problem_id": "test/geometry/106",
+"subject": "geometry",
+"level": 3,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 429.25,
+"split": "train"
+},
+{
+"problem_id": "test/geometry/113",
+"subject": "geometry",
+"level": 5,
+"answer": 9,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 744.0,
+"split": "train"
+},
+{
+"problem_id": "test/geometry/134",
+"subject": "geometry",
+"level": 4,
+"answer": 50,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 524.0,
+"split": "train"
+},
+{
+"problem_id": "test/geometry/145",
+"subject": "geometry",
+"level": 2,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 341.5,
+"split": "test"
+},
+{
+"problem_id": "test/geometry/148",
+"subject": "geometry",
+"level": 3,
+"answer": 8,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 586.25,
+"split": "train"
+},
+{
+"problem_id": "test/geometry/160",
+"subject": "geometry",
+"level": 2,
+"answer": 36,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 330.25,
+"split": "train"
+},
+{
+"problem_id": "test/geometry/169",
+"subject": "geometry",
+"level": 5,
+"answer": 54,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 480.75,
+"split": "train"
+},
+{
+"problem_id": "test/geometry/179",
+"subject": "geometry",
+"level": 2,
+"answer": 8918,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 477.0,
+"split": "test"
+},
+{
+"problem_id": "test/geometry/184",
+"subject": "geometry",
+"level": 3,
+"answer": 12,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 311.5,
+"split": "train"
+},
+{
+"problem_id": "test/geometry/196",
+"subject": "geometry",
+"level": 5,
+"answer": 5,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 820.0,
+"split": "train"
+},
+{
+"problem_id": "test/geometry/198",
+"subject": "geometry",
+"level": 3,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 585.0,
+"split": "test"
+},
+{
+"problem_id": "test/geometry/208",
+"subject": "geometry",
+"level": 4,
+"answer": 12,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 804.5,
+"split": "train"
+},
+{
+"problem_id": "test/geometry/229",
+"subject": "geometry",
+"level": 2,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 293.0,
+"split": "train"
+},
+{
+"problem_id": "test/geometry/231",
+"subject": "geometry",
+"level": 4,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 618.25,
+"split": "val"
+},
+{
+"problem_id": "test/geometry/245",
+"subject": "geometry",
+"level": 4,
+"answer": 216,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 544.0,
+"split": "train"
+},
+{
+"problem_id": "test/geometry/280",
+"subject": "geometry",
+"level": 1,
+"answer": 0,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 242.25,
+"split": "train"
+},
+{
+"problem_id": "test/geometry/31",
+"subject": "geometry",
+"level": 4,
+"answer": 9,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 522.25,
+"split": "train"
+},
+{
+"problem_id": "test/geometry/315",
+"subject": "geometry",
+"level": 2,
+"answer": 10,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 285.25,
+"split": "train"
+},
+{
+"problem_id": "test/geometry/321",
+"subject": "geometry",
+"level": 1,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 382.75,
+"split": "test"
+},
+{
+"problem_id": "test/geometry/328",
+"subject": "geometry",
+"level": 5,
+"answer": 301,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 684.25,
+"split": "train"
+},
+{
+"problem_id": "test/geometry/404",
+"subject": "geometry",
+"level": 1,
+"answer": 8,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 526.75,
+"split": "test"
+},
+{
+"problem_id": "test/geometry/411",
+"subject": "geometry",
+"level": 4,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 750.5,
+"split": "val"
+},
+{
+"problem_id": "test/geometry/442",
+"subject": "geometry",
+"level": 4,
+"answer": 14,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 673.5,
+"split": "train"
+},
+{
+"problem_id": "test/geometry/477",
+"subject": "geometry",
+"level": 4,
+"answer": 50,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 737.0,
+"split": "val"
+},
+{
+"problem_id": "test/geometry/76",
+"subject": "geometry",
+"level": 2,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 225.5,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/103",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 1024.0,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/122",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 508,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 994.5,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/135",
+"subject": "intermediate_algebra",
+"level": 3,
+"answer": 16,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 634.25,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/142",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 763,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 695.0,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/146",
+"subject": "intermediate_algebra",
+"level": 2,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 301.5,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/147",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 13,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 813.25,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/158",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": -1,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 826.5,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/167",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 47,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 584.25,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/199",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 8080,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 812.75,
+"split": "val"
+},
+{
+"problem_id": "test/intermediate_algebra/234",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 772.75,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/241",
+"subject": "intermediate_algebra",
+"level": 3,
+"answer": 973,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 1024.0,
+"split": "test"
+},
+{
+"problem_id": "test/intermediate_algebra/242",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": -1,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 820.5,
+"split": "test"
+},
+{
+"problem_id": "test/intermediate_algebra/257",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 731.5,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/258",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 997,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 897.25,
+"split": "val"
+},
+{
+"problem_id": "test/intermediate_algebra/278",
+"subject": "intermediate_algebra",
+"level": 3,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 796.0,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/292",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 20,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 692.25,
+"split": "test"
+},
+{
+"problem_id": "test/intermediate_algebra/302",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 27,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 723.5,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/310",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": -10,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 710.75,
+"split": "val"
+},
+{
+"problem_id": "test/intermediate_algebra/331",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 9,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 833.75,
+"split": "val"
+},
+{
+"problem_id": "test/intermediate_algebra/348",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 858.0,
+"split": "test"
+},
+{
+"problem_id": "test/intermediate_algebra/349",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 87,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 921.0,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/350",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 2007,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 1024.0,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/353",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 31,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 888.5,
+"split": "val"
+},
+{
+"problem_id": "test/intermediate_algebra/363",
+"subject": "intermediate_algebra",
+"level": 2,
+"answer": -8,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 778.0,
+"split": "test"
+},
+{
+"problem_id": "test/intermediate_algebra/397",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 598.5,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/405",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 1700,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 775.75,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/406",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 501,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 734.25,
+"split": "val"
+},
+{
+"problem_id": "test/intermediate_algebra/410",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": -63,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 937.5,
+"split": "test"
+},
+{
+"problem_id": "test/intermediate_algebra/418",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 830.25,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/42",
+"subject": "intermediate_algebra",
+"level": 3,
+"answer": 270,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 929.75,
+"split": "val"
+},
+{
+"problem_id": "test/intermediate_algebra/441",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": -4,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 490.0,
+"split": "test"
+},
+{
+"problem_id": "test/intermediate_algebra/450",
+"subject": "intermediate_algebra",
+"level": 1,
+"answer": 8,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 627.75,
+"split": "val"
+},
+{
+"problem_id": "test/intermediate_algebra/473",
+"subject": "intermediate_algebra",
+"level": 2,
+"answer": 12,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 643.25,
+"split": "test"
+},
+{
+"problem_id": "test/intermediate_algebra/481",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 5,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 794.0,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/534",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 10,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 690.5,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/541",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 406,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 839.5,
+"split": "val"
+},
+{
+"problem_id": "test/intermediate_algebra/548",
+"subject": "intermediate_algebra",
+"level": 3,
+"answer": -1,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 497.75,
+"split": "val"
+},
+{
+"problem_id": "test/intermediate_algebra/565",
+"subject": "intermediate_algebra",
+"level": 1,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 348.25,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/566",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 7,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 744.5,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/568",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 150,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 635.25,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/569",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 401,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 883.75,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/582",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 19,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 734.25,
+"split": "val"
+},
+{
+"problem_id": "test/intermediate_algebra/612",
+"subject": "intermediate_algebra",
+"level": 1,
+"answer": 22,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 719.75,
+"split": "val"
+},
+{
+"problem_id": "test/intermediate_algebra/618",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 504,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 992.5,
+"split": "val"
+},
+{
+"problem_id": "test/intermediate_algebra/629",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 743.0,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/630",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 559.0,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/639",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 746.75,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/645",
+"subject": "intermediate_algebra",
+"level": 1,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 282.0,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/652",
+"subject": "intermediate_algebra",
+"level": 3,
+"answer": 10,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 658.75,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/689",
+"subject": "intermediate_algebra",
+"level": 1,
+"answer": 25,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 670.25,
+"split": "val"
+},
+{
+"problem_id": "test/intermediate_algebra/695",
+"subject": "intermediate_algebra",
+"level": 2,
+"answer": 12,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 953.25,
+"split": "test"
+},
+{
+"problem_id": "test/intermediate_algebra/699",
+"subject": "intermediate_algebra",
+"level": 3,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 678.5,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/706",
+"subject": "intermediate_algebra",
+"level": 2,
+"answer": -9,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 362.25,
+"split": "val"
+},
+{
+"problem_id": "test/intermediate_algebra/715",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 15,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 1024.0,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/723",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 850,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 839.75,
+"split": "test"
+},
+{
+"problem_id": "test/intermediate_algebra/747",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 12,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 893.25,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/763",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 18,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 482.75,
+"split": "test"
+},
+{
+"problem_id": "test/intermediate_algebra/768",
+"subject": "intermediate_algebra",
+"level": 2,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 786.75,
+"split": "val"
+},
+{
+"problem_id": "test/intermediate_algebra/77",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 15,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 990.5,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/784",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 89,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 852.25,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/794",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 90,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 691.5,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/803",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 1001.0,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/82",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 827.25,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/831",
+"subject": "intermediate_algebra",
+"level": 3,
+"answer": -64,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 713.75,
+"split": "val"
+},
+{
+"problem_id": "test/intermediate_algebra/836",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 49,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 1013.75,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/838",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 4036,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 799.0,
+"split": "val"
+},
+{
+"problem_id": "test/intermediate_algebra/847",
+"subject": "intermediate_algebra",
+"level": 3,
+"answer": 104,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 765.0,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/849",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 111,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 838.25,
+"split": "test"
+},
+{
+"problem_id": "test/intermediate_algebra/853",
+"subject": "intermediate_algebra",
+"level": 2,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 781.0,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/862",
+"subject": "intermediate_algebra",
+"level": 1,
+"answer": 28,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 165.25,
+"split": "val"
+},
+{
+"problem_id": "test/intermediate_algebra/867",
+"subject": "intermediate_algebra",
+"level": 3,
+"answer": -3,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 842.25,
+"split": "train"
+},
+{
+"problem_id": "test/intermediate_algebra/900",
+"subject": "intermediate_algebra",
+"level": 3,
+"answer": -4,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 408.75,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/10",
+"subject": "number_theory",
+"level": 4,
+"answer": 10,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 854.75,
+"split": "test"
+},
+{
+"problem_id": "test/number_theory/101",
+"subject": "number_theory",
+"level": 5,
+"answer": 1155,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 1024.0,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/117",
+"subject": "number_theory",
+"level": 4,
+"answer": 10,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 830.25,
+"split": "val"
+},
+{
+"problem_id": "test/number_theory/119",
+"subject": "number_theory",
+"level": 2,
+"answer": 990,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 478.75,
+"split": "val"
+},
+{
+"problem_id": "test/number_theory/121",
+"subject": "number_theory",
+"level": 5,
+"answer": 46,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 414.5,
+"split": "val"
+},
+{
+"problem_id": "test/number_theory/134",
+"subject": "number_theory",
+"level": 5,
+"answer": 8,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 778.75,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/142",
+"subject": "number_theory",
+"level": 5,
+"answer": 11,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 818.25,
+"split": "val"
+},
+{
+"problem_id": "test/number_theory/165",
+"subject": "number_theory",
+"level": 3,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 452.5,
+"split": "test"
+},
+{
+"problem_id": "test/number_theory/168",
+"subject": "number_theory",
+"level": 1,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 326.25,
+"split": "val"
+},
+{
+"problem_id": "test/number_theory/17",
+"subject": "number_theory",
+"level": 2,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 331.0,
+"split": "val"
+},
+{
+"problem_id": "test/number_theory/170",
+"subject": "number_theory",
+"level": 5,
+"answer": 11,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 601.5,
+"split": "test"
+},
+{
+"problem_id": "test/number_theory/175",
+"subject": "number_theory",
+"level": 2,
+"answer": 7,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 365.5,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/179",
+"subject": "number_theory",
+"level": 3,
+"answer": 30,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 702.0,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/181",
+"subject": "number_theory",
+"level": 4,
+"answer": 8,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 588.5,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/189",
+"subject": "number_theory",
+"level": 4,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 277.25,
+"split": "val"
+},
+{
+"problem_id": "test/number_theory/191",
+"subject": "number_theory",
+"level": 5,
+"answer": 29,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 723.75,
+"split": "val"
+},
+{
+"problem_id": "test/number_theory/192",
+"subject": "number_theory",
+"level": 5,
+"answer": 116,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 479.25,
+"split": "test"
+},
+{
+"problem_id": "test/number_theory/195",
+"subject": "number_theory",
+"level": 3,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 348.0,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/210",
+"subject": "number_theory",
+"level": 5,
+"answer": 60,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 685.75,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/218",
+"subject": "number_theory",
+"level": 1,
+"answer": 5,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 611.25,
+"split": "val"
+},
+{
+"problem_id": "test/number_theory/225",
+"subject": "number_theory",
+"level": 3,
+"answer": 13,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 624.5,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/234",
+"subject": "number_theory",
+"level": 4,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 997.25,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/246",
+"subject": "number_theory",
+"level": 2,
+"answer": 0,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 565.75,
+"split": "val"
+},
+{
+"problem_id": "test/number_theory/251",
+"subject": "number_theory",
+"level": 3,
+"answer": 0,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 648.0,
+"split": "val"
+},
+{
+"problem_id": "test/number_theory/252",
+"subject": "number_theory",
+"level": 4,
+"answer": 21,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 596.0,
+"split": "test"
+},
+{
+"problem_id": "test/number_theory/255",
+"subject": "number_theory",
+"level": 2,
+"answer": 729,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 324.0,
+"split": "test"
+},
+{
+"problem_id": "test/number_theory/280",
+"subject": "number_theory",
+"level": 5,
+"answer": 25,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 633.0,
+"split": "val"
+},
+{
+"problem_id": "test/number_theory/284",
+"subject": "number_theory",
+"level": 4,
+"answer": 20,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 730.75,
+"split": "val"
+},
+{
+"problem_id": "test/number_theory/288",
+"subject": "number_theory",
+"level": 3,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 447.75,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/296",
+"subject": "number_theory",
+"level": 4,
+"answer": 17,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 930.5,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/3",
+"subject": "number_theory",
+"level": 5,
+"answer": 44,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 550.25,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/300",
+"subject": "number_theory",
+"level": 2,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 388.5,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/313",
+"subject": "number_theory",
+"level": 4,
+"answer": 16,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 483.5,
+"split": "test"
+},
+{
+"problem_id": "test/number_theory/316",
+"subject": "number_theory",
+"level": 4,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 800.25,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/338",
+"subject": "number_theory",
+"level": 1,
+"answer": 5,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 277.5,
+"split": "test"
+},
+{
+"problem_id": "test/number_theory/339",
+"subject": "number_theory",
+"level": 5,
+"answer": 12,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 828.0,
+"split": "val"
+},
+{
+"problem_id": "test/number_theory/340",
+"subject": "number_theory",
+"level": 1,
+"answer": 127,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 782.75,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/341",
+"subject": "number_theory",
+"level": 4,
+"answer": 10,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 500.0,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/344",
+"subject": "number_theory",
+"level": 3,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 634.75,
+"split": "test"
+},
+{
+"problem_id": "test/number_theory/345",
+"subject": "number_theory",
+"level": 4,
+"answer": 160,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 608.25,
+"split": "val"
+},
+{
+"problem_id": "test/number_theory/355",
+"subject": "number_theory",
+"level": 4,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 597.75,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/364",
+"subject": "number_theory",
+"level": 4,
+"answer": 0,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 513.75,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/369",
+"subject": "number_theory",
+"level": 3,
+"answer": 7,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 620.75,
+"split": "test"
+},
+{
+"problem_id": "test/number_theory/371",
+"subject": "number_theory",
+"level": 3,
+"answer": 144,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 409.0,
+"split": "test"
+},
+{
+"problem_id": "test/number_theory/372",
+"subject": "number_theory",
+"level": 1,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 575.0,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/377",
+"subject": "number_theory",
+"level": 4,
+"answer": 333,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 465.5,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/383",
+"subject": "number_theory",
+"level": 4,
+"answer": 0,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 645.25,
+"split": "test"
+},
+{
+"problem_id": "test/number_theory/391",
+"subject": "number_theory",
+"level": 5,
+"answer": 12,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 333.0,
+"split": "test"
+},
+{
+"problem_id": "test/number_theory/410",
+"subject": "number_theory",
+"level": 3,
+"answer": 40,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 824.25,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/412",
+"subject": "number_theory",
+"level": 3,
+"answer": 225,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 509.0,
+"split": "test"
+},
+{
+"problem_id": "test/number_theory/414",
+"subject": "number_theory",
+"level": 2,
+"answer": 754,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 324.5,
+"split": "val"
+},
+{
+"problem_id": "test/number_theory/429",
+"subject": "number_theory",
+"level": 2,
+"answer": 621,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 604.75,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/437",
+"subject": "number_theory",
+"level": 5,
+"answer": 9,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 811.5,
+"split": "val"
+},
+{
+"problem_id": "test/number_theory/45",
+"subject": "number_theory",
+"level": 3,
+"answer": 12,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 494.5,
+"split": "val"
+},
+{
+"problem_id": "test/number_theory/452",
+"subject": "number_theory",
+"level": 2,
+"answer": 12,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 844.0,
+"split": "test"
+},
+{
+"problem_id": "test/number_theory/462",
+"subject": "number_theory",
+"level": 4,
+"answer": 451,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 488.0,
+"split": "test"
+},
+{
+"problem_id": "test/number_theory/466",
+"subject": "number_theory",
+"level": 4,
+"answer": 52,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 482.5,
+"split": "val"
+},
+{
+"problem_id": "test/number_theory/471",
+"subject": "number_theory",
+"level": 3,
+"answer": 9,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 346.75,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/475",
+"subject": "number_theory",
+"level": 5,
+"answer": 17,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 719.5,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/478",
+"subject": "number_theory",
+"level": 5,
+"answer": 981,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 772.25,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/489",
+"subject": "number_theory",
+"level": 5,
+"answer": 8000,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 877.5,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/501",
+"subject": "number_theory",
+"level": 2,
+"answer": 15,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 623.25,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/505",
+"subject": "number_theory",
+"level": 4,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 548.0,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/512",
+"subject": "number_theory",
+"level": 5,
+"answer": 1016,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 670.0,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/516",
+"subject": "number_theory",
+"level": 4,
+"answer": 10,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 1024.0,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/517",
+"subject": "number_theory",
+"level": 5,
+"answer": 41,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 474.25,
+"split": "val"
+},
+{
+"problem_id": "test/number_theory/52",
+"subject": "number_theory",
+"level": 4,
+"answer": 7,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 624.25,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/535",
+"subject": "number_theory",
+"level": 2,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 492.0,
+"split": "val"
+},
+{
+"problem_id": "test/number_theory/539",
+"subject": "number_theory",
+"level": 2,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 314.75,
+"split": "test"
+},
+{
+"problem_id": "test/number_theory/65",
+"subject": "number_theory",
+"level": 3,
+"answer": 32,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 309.75,
+"split": "test"
+},
+{
+"problem_id": "test/number_theory/69",
+"subject": "number_theory",
+"level": 3,
+"answer": 5636,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 560.25,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/79",
+"subject": "number_theory",
+"level": 5,
+"answer": 16592,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 1024.0,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/84",
+"subject": "number_theory",
+"level": 5,
+"answer": 512,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 894.75,
+"split": "train"
+},
+{
+"problem_id": "test/number_theory/88",
+"subject": "number_theory",
+"level": 5,
+"answer": 10901,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 614.75,
+"split": "val"
+},
+{
+"problem_id": "test/prealgebra/10",
+"subject": "prealgebra",
+"level": 3,
+"answer": 1320,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 249.75,
+"split": "test"
+},
+{
+"problem_id": "test/prealgebra/130",
+"subject": "prealgebra",
+"level": 5,
+"answer": 298,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 702.5,
+"split": "val"
+},
+{
+"problem_id": "test/prealgebra/15",
+"subject": "prealgebra",
+"level": 3,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 568.75,
+"split": "val"
+},
+{
+"problem_id": "test/prealgebra/152",
+"subject": "prealgebra",
+"level": 4,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 346.0,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/16",
+"subject": "prealgebra",
+"level": 4,
+"answer": -3,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 470.25,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/173",
+"subject": "prealgebra",
+"level": 4,
+"answer": 70,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 328.0,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/182",
+"subject": "prealgebra",
+"level": 4,
+"answer": 9,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 371.25,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/195",
+"subject": "prealgebra",
+"level": 4,
+"answer": 10,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 301.25,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/2",
+"subject": "prealgebra",
+"level": 4,
+"answer": 2520,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 408.0,
+"split": "test"
+},
+{
+"problem_id": "test/prealgebra/20",
+"subject": "prealgebra",
+"level": 5,
+"answer": 13,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 527.75,
+"split": "val"
+},
+{
+"problem_id": "test/prealgebra/228",
+"subject": "prealgebra",
+"level": 3,
+"answer": 7,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 480.5,
+"split": "test"
+},
+{
+"problem_id": "test/prealgebra/235",
+"subject": "prealgebra",
+"level": 2,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 386.25,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/247",
+"subject": "prealgebra",
+"level": 4,
+"answer": 20,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 427.25,
+"split": "test"
+},
+{
+"problem_id": "test/prealgebra/254",
+"subject": "prealgebra",
+"level": 3,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 373.0,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/257",
+"subject": "prealgebra",
+"level": 5,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 621.0,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/274",
+"subject": "prealgebra",
+"level": 5,
+"answer": 30,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 896.25,
+"split": "test"
+},
+{
+"problem_id": "test/prealgebra/289",
+"subject": "prealgebra",
+"level": 3,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 456.75,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/299",
+"subject": "prealgebra",
+"level": 2,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 270.25,
+"split": "val"
+},
+{
+"problem_id": "test/prealgebra/304",
+"subject": "prealgebra",
+"level": 5,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 655.25,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/305",
+"subject": "prealgebra",
+"level": 5,
+"answer": 330,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 326.0,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/312",
+"subject": "prealgebra",
+"level": 3,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 243.0,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/34",
+"subject": "prealgebra",
+"level": 2,
+"answer": 9,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 222.25,
+"split": "val"
+},
+{
+"problem_id": "test/prealgebra/344",
+"subject": "prealgebra",
+"level": 1,
+"answer": 120,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 275.0,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/346",
+"subject": "prealgebra",
+"level": 2,
+"answer": 70,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 233.75,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/367",
+"subject": "prealgebra",
+"level": 3,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 364.75,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/378",
+"subject": "prealgebra",
+"level": 3,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 554.25,
+"split": "val"
+},
+{
+"problem_id": "test/prealgebra/383",
+"subject": "prealgebra",
+"level": 2,
+"answer": 28,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 443.0,
+"split": "val"
+},
+{
+"problem_id": "test/prealgebra/386",
+"subject": "prealgebra",
+"level": 4,
+"answer": 180,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 429.25,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/409",
+"subject": "prealgebra",
+"level": 4,
+"answer": 7,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 430.25,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/414",
+"subject": "prealgebra",
+"level": 2,
+"answer": -18,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 267.75,
+"split": "val"
+},
+{
+"problem_id": "test/prealgebra/419",
+"subject": "prealgebra",
+"level": 1,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 522.5,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/428",
+"subject": "prealgebra",
+"level": 3,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 265.75,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/43",
+"subject": "prealgebra",
+"level": 1,
+"answer": 80,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 240.75,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/432",
+"subject": "prealgebra",
+"level": 2,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 241.75,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/433",
+"subject": "prealgebra",
+"level": 2,
+"answer": 9,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 236.75,
+"split": "test"
+},
+{
+"problem_id": "test/prealgebra/449",
+"subject": "prealgebra",
+"level": 4,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 408.25,
+"split": "val"
+},
+{
+"problem_id": "test/prealgebra/453",
+"subject": "prealgebra",
+"level": 3,
+"answer": -9,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 503.75,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/467",
+"subject": "prealgebra",
+"level": 3,
+"answer": 150,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 289.5,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/476",
+"subject": "prealgebra",
+"level": 5,
+"answer": 133,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 611.75,
+"split": "test"
+},
+{
+"problem_id": "test/prealgebra/48",
+"subject": "prealgebra",
+"level": 3,
+"answer": 160,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 281.75,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/481",
+"subject": "prealgebra",
+"level": 4,
+"answer": 19,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 597.5,
+"split": "val"
+},
+{
+"problem_id": "test/prealgebra/485",
+"subject": "prealgebra",
+"level": 4,
+"answer": 1518,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 270.75,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/486",
+"subject": "prealgebra",
+"level": 2,
+"answer": 7,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 299.0,
+"split": "val"
+},
+{
+"problem_id": "test/prealgebra/502",
+"subject": "prealgebra",
+"level": 3,
+"answer": 192,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 296.25,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/511",
+"subject": "prealgebra",
+"level": 1,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 334.75,
+"split": "test"
+},
+{
+"problem_id": "test/prealgebra/516",
+"subject": "prealgebra",
+"level": 2,
+"answer": 68,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 230.25,
+"split": "test"
+},
+{
+"problem_id": "test/prealgebra/525",
+"subject": "prealgebra",
+"level": 2,
+"answer": 78,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 375.5,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/565",
+"subject": "prealgebra",
+"level": 3,
+"answer": 30,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 379.0,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/572",
+"subject": "prealgebra",
+"level": 1,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 272.25,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/590",
+"subject": "prealgebra",
+"level": 3,
+"answer": 40,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 473.25,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/603",
+"subject": "prealgebra",
+"level": 2,
+"answer": -99,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 191.5,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/612",
+"subject": "prealgebra",
+"level": 3,
+"answer": 24,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 208.75,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/616",
+"subject": "prealgebra",
+"level": 4,
+"answer": 247000,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 258.5,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/617",
+"subject": "prealgebra",
+"level": 1,
+"answer": 37,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 218.75,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/618",
+"subject": "prealgebra",
+"level": 2,
+"answer": 72,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 261.0,
+"split": "val"
+},
+{
+"problem_id": "test/prealgebra/637",
+"subject": "prealgebra",
+"level": 1,
+"answer": 7,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 187.75,
+"split": "val"
+},
+{
+"problem_id": "test/prealgebra/650",
+"subject": "prealgebra",
+"level": 5,
+"answer": 157,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 1024.0,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/670",
+"subject": "prealgebra",
+"level": 4,
+"answer": 40,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 299.0,
+"split": "test"
+},
+{
+"problem_id": "test/prealgebra/671",
+"subject": "prealgebra",
+"level": 5,
+"answer": 68,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 284.5,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/680",
+"subject": "prealgebra",
+"level": 1,
+"answer": 64,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 319.25,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/683",
+"subject": "prealgebra",
+"level": 1,
+"answer": 160,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 274.0,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/684",
+"subject": "prealgebra",
+"level": 5,
+"answer": 36,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 363.25,
+"split": "val"
+},
+{
+"problem_id": "test/prealgebra/693",
+"subject": "prealgebra",
+"level": 2,
+"answer": 120,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 233.75,
+"split": "val"
+},
+{
+"problem_id": "test/prealgebra/70",
+"subject": "prealgebra",
+"level": 1,
+"answer": 55,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 283.5,
+"split": "val"
+},
+{
+"problem_id": "test/prealgebra/720",
+"subject": "prealgebra",
+"level": 2,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 341.75,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/724",
+"subject": "prealgebra",
+"level": 4,
+"answer": -3969,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 278.25,
+"split": "val"
+},
+{
+"problem_id": "test/prealgebra/742",
+"subject": "prealgebra",
+"level": 2,
+"answer": 140,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 363.75,
+"split": "val"
+},
+{
+"problem_id": "test/prealgebra/744",
+"subject": "prealgebra",
+"level": 1,
+"answer": 0,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 284.0,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/746",
+"subject": "prealgebra",
+"level": 2,
+"answer": 45,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 367.75,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/750",
+"subject": "prealgebra",
+"level": 2,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 366.0,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/752",
+"subject": "prealgebra",
+"level": 4,
+"answer": 5040,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 321.25,
+"split": "test"
+},
+{
+"problem_id": "test/prealgebra/777",
+"subject": "prealgebra",
+"level": 2,
+"answer": 18,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 252.75,
+"split": "val"
+},
+{
+"problem_id": "test/prealgebra/787",
+"subject": "prealgebra",
+"level": 5,
+"answer": 220,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 331.5,
+"split": "val"
+},
+{
+"problem_id": "test/prealgebra/79",
+"subject": "prealgebra",
+"level": 2,
+"answer": 27,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 262.5,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/82",
+"subject": "prealgebra",
+"level": 2,
+"answer": 45,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 210.25,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/820",
+"subject": "prealgebra",
+"level": 3,
+"answer": 480,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 405.5,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/832",
+"subject": "prealgebra",
+"level": 3,
+"answer": 400,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 282.5,
+"split": "val"
+},
+{
+"problem_id": "test/prealgebra/834",
+"subject": "prealgebra",
+"level": 2,
+"answer": 84,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 318.0,
+"split": "train"
+},
+{
+"problem_id": "test/prealgebra/84",
+"subject": "prealgebra",
+"level": 3,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 452.5,
+"split": "val"
+},
+{
+"problem_id": "test/prealgebra/843",
+"subject": "prealgebra",
+"level": 2,
+"answer": 14,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 281.5,
+"split": "train"
+},
+{
+"problem_id": "test/precalculus/109",
+"subject": "precalculus",
+"level": 5,
+"answer": 49,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 822.25,
+"split": "train"
+},
+{
+"problem_id": "test/precalculus/127",
+"subject": "precalculus",
+"level": 5,
+"answer": 4018,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 1024.0,
+"split": "train"
+},
+{
+"problem_id": "test/precalculus/136",
+"subject": "precalculus",
+"level": 1,
+"answer": -41,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 295.5,
+"split": "train"
+},
+{
+"problem_id": "test/precalculus/138",
+"subject": "precalculus",
+"level": 4,
+"answer": -2,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 820.25,
+"split": "test"
+},
+{
+"problem_id": "test/precalculus/155",
+"subject": "precalculus",
+"level": 3,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 446.75,
+"split": "train"
+},
+{
+"problem_id": "test/precalculus/173",
+"subject": "precalculus",
+"level": 1,
+"answer": -21,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 229.25,
+"split": "test"
+},
+{
+"problem_id": "test/precalculus/185",
+"subject": "precalculus",
+"level": 3,
+"answer": 70,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 418.0,
+"split": "test"
+},
+{
+"problem_id": "test/precalculus/210",
+"subject": "precalculus",
+"level": 3,
+"answer": 8,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 724.5,
+"split": "train"
+},
+{
+"problem_id": "test/precalculus/221",
+"subject": "precalculus",
+"level": 1,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 360.0,
+"split": "train"
+},
+{
+"problem_id": "test/precalculus/316",
+"subject": "precalculus",
+"level": 4,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 966.75,
+"split": "val"
+},
+{
+"problem_id": "test/precalculus/362",
+"subject": "precalculus",
+"level": 4,
+"answer": 251,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 880.5,
+"split": "train"
+},
+{
+"problem_id": "test/precalculus/398",
+"subject": "precalculus",
+"level": 2,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 994.0,
+"split": "train"
+},
+{
+"problem_id": "test/precalculus/41",
+"subject": "precalculus",
+"level": 4,
+"answer": 48,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 959.75,
+"split": "val"
+},
+{
+"problem_id": "test/precalculus/448",
+"subject": "precalculus",
+"level": 2,
+"answer": -6,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 532.0,
+"split": "train"
+},
+{
+"problem_id": "test/precalculus/475",
+"subject": "precalculus",
+"level": 2,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 917.0,
+"split": "train"
+},
+{
+"problem_id": "test/precalculus/491",
+"subject": "precalculus",
+"level": 1,
+"answer": -1,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 278.75,
+"split": "train"
+},
+{
+"problem_id": "test/precalculus/511",
+"subject": "precalculus",
+"level": 3,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 864.0,
+"split": "train"
+},
+{
+"problem_id": "test/precalculus/535",
+"subject": "precalculus",
+"level": 5,
+"answer": 14,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 1024.0,
+"split": "train"
+},
+{
+"problem_id": "test/precalculus/538",
+"subject": "precalculus",
+"level": 4,
+"answer": 12,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 1020.25,
+"split": "train"
+},
+{
+"problem_id": "test/precalculus/540",
+"subject": "precalculus",
+"level": 3,
+"answer": -12,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 368.0,
+"split": "train"
+},
+{
+"problem_id": "test/precalculus/81",
+"subject": "precalculus",
+"level": 5,
+"answer": 7,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 978.5,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1003",
+"subject": "algebra",
+"level": 2,
+"answer": 9,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 462.75,
+"split": "val"
+},
+{
+"problem_id": "train/algebra/1010",
+"subject": "algebra",
+"level": 4,
+"answer": 59,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 345.75,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/1017",
+"subject": "algebra",
+"level": 5,
+"answer": 8,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 755.0,
+"split": "val"
+},
+{
+"problem_id": "train/algebra/1031",
+"subject": "algebra",
+"level": 2,
+"answer": 31,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 316.0,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1037",
+"subject": "algebra",
+"level": 5,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 714.25,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1045",
+"subject": "algebra",
+"level": 5,
+"answer": 52,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 785.5,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/1050",
+"subject": "algebra",
+"level": 5,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 389.0,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/1082",
+"subject": "algebra",
+"level": 4,
+"answer": -6,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 760.5,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1118",
+"subject": "algebra",
+"level": 2,
+"answer": 22,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 567.5,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1125",
+"subject": "algebra",
+"level": 1,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 317.75,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1133",
+"subject": "algebra",
+"level": 4,
+"answer": 12,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 396.5,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1140",
+"subject": "algebra",
+"level": 3,
+"answer": 7,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 797.75,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1148",
+"subject": "algebra",
+"level": 3,
+"answer": -12,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 294.25,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1150",
+"subject": "algebra",
+"level": 2,
+"answer": 60,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 303.75,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1154",
+"subject": "algebra",
+"level": 3,
+"answer": 83,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 229.25,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1188",
+"subject": "algebra",
+"level": 5,
+"answer": 46,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 755.25,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/119",
+"subject": "algebra",
+"level": 4,
+"answer": 35,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 344.0,
+"split": "val"
+},
+{
+"problem_id": "train/algebra/1207",
+"subject": "algebra",
+"level": 4,
+"answer": 16,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 398.25,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/1212",
+"subject": "algebra",
+"level": 1,
+"answer": -20,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 561.25,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1221",
+"subject": "algebra",
+"level": 4,
+"answer": 11,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 456.5,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/1223",
+"subject": "algebra",
+"level": 3,
+"answer": 9,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 343.25,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/1229",
+"subject": "algebra",
+"level": 3,
+"answer": -6,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 437.25,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1231",
+"subject": "algebra",
+"level": 5,
+"answer": 20,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 740.0,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/1244",
+"subject": "algebra",
+"level": 3,
+"answer": 12,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 352.5,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/1248",
+"subject": "algebra",
+"level": 3,
+"answer": 343,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 542.5,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1282",
+"subject": "algebra",
+"level": 3,
+"answer": 9,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 265.5,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1283",
+"subject": "algebra",
+"level": 2,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 402.5,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/1284",
+"subject": "algebra",
+"level": 1,
+"answer": 27,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 268.0,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1288",
+"subject": "algebra",
+"level": 4,
+"answer": 16,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 412.0,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1297",
+"subject": "algebra",
+"level": 1,
+"answer": 17,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 279.5,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1304",
+"subject": "algebra",
+"level": 4,
+"answer": 9,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 343.0,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1310",
+"subject": "algebra",
+"level": 3,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 481.75,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1312",
+"subject": "algebra",
+"level": 1,
+"answer": 3800,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 266.75,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1316",
+"subject": "algebra",
+"level": 2,
+"answer": 7,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 340.25,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/1319",
+"subject": "algebra",
+"level": 3,
+"answer": 13382,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 398.25,
+"split": "val"
+},
+{
+"problem_id": "train/algebra/1333",
+"subject": "algebra",
+"level": 5,
+"answer": 45,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 642.5,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1353",
+"subject": "algebra",
+"level": 2,
+"answer": 17,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 247.75,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/1370",
+"subject": "algebra",
+"level": 4,
+"answer": 275,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 528.75,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1378",
+"subject": "algebra",
+"level": 5,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 419.75,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1387",
+"subject": "algebra",
+"level": 4,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 644.75,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1401",
+"subject": "algebra",
+"level": 2,
+"answer": 5,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 324.25,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1415",
+"subject": "algebra",
+"level": 5,
+"answer": 50,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 985.25,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1418",
+"subject": "algebra",
+"level": 5,
+"answer": 75,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 786.75,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1424",
+"subject": "algebra",
+"level": 2,
+"answer": 16,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 398.25,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1425",
+"subject": "algebra",
+"level": 1,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 289.0,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1430",
+"subject": "algebra",
+"level": 3,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 406.0,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1431",
+"subject": "algebra",
+"level": 2,
+"answer": 200,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 474.25,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1441",
+"subject": "algebra",
+"level": 2,
+"answer": 7,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 452.5,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1456",
+"subject": "algebra",
+"level": 2,
+"answer": 11,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 556.75,
+"split": "val"
+},
+{
+"problem_id": "train/algebra/148",
+"subject": "algebra",
+"level": 3,
+"answer": 5,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 429.5,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1496",
+"subject": "algebra",
+"level": 2,
+"answer": 49,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 279.0,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/1502",
+"subject": "algebra",
+"level": 5,
+"answer": 32,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 641.75,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/152",
+"subject": "algebra",
+"level": 2,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 201.25,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1524",
+"subject": "algebra",
+"level": 4,
+"answer": 5,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 881.0,
+"split": "val"
+},
+{
+"problem_id": "train/algebra/1535",
+"subject": "algebra",
+"level": 2,
+"answer": 11,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 379.5,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1555",
+"subject": "algebra",
+"level": 1,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 309.75,
+"split": "val"
+},
+{
+"problem_id": "train/algebra/1562",
+"subject": "algebra",
+"level": 4,
+"answer": -15,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 566.5,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1565",
+"subject": "algebra",
+"level": 5,
+"answer": 20,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 371.0,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/1583",
+"subject": "algebra",
+"level": 5,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 397.5,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/1596",
+"subject": "algebra",
+"level": 5,
+"answer": 450,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 782.0,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1597",
+"subject": "algebra",
+"level": 5,
+"answer": 12,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 366.75,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1600",
+"subject": "algebra",
+"level": 4,
+"answer": 56,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 352.25,
+"split": "val"
+},
+{
+"problem_id": "train/algebra/1605",
+"subject": "algebra",
+"level": 5,
+"answer": 608,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 552.25,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1614",
+"subject": "algebra",
+"level": 2,
+"answer": 19,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 473.25,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1635",
+"subject": "algebra",
+"level": 5,
+"answer": 236,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 646.75,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1639",
+"subject": "algebra",
+"level": 4,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 608.25,
+"split": "val"
+},
+{
+"problem_id": "train/algebra/1642",
+"subject": "algebra",
+"level": 3,
+"answer": 7,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 472.25,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1674",
+"subject": "algebra",
+"level": 4,
+"answer": -3,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 825.0,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1682",
+"subject": "algebra",
+"level": 2,
+"answer": 21,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 305.25,
+"split": "val"
+},
+{
+"problem_id": "train/algebra/1683",
+"subject": "algebra",
+"level": 4,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 621.5,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1714",
+"subject": "algebra",
+"level": 4,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 561.5,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1725",
+"subject": "algebra",
+"level": 5,
+"answer": -24,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 337.0,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1734",
+"subject": "algebra",
+"level": 2,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 499.25,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1742",
+"subject": "algebra",
+"level": 4,
+"answer": 5,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 466.0,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/1743",
+"subject": "algebra",
+"level": 5,
+"answer": 27,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 979.25,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/182",
+"subject": "algebra",
+"level": 1,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 223.75,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/184",
+"subject": "algebra",
+"level": 5,
+"answer": 36,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 706.25,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/186",
+"subject": "algebra",
+"level": 2,
+"answer": 10,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 626.0,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/19",
+"subject": "algebra",
+"level": 3,
+"answer": 45,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 550.5,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/196",
+"subject": "algebra",
+"level": 5,
+"answer": -5,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 388.75,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/2",
+"subject": "algebra",
+"level": 3,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 346.25,
+"split": "val"
+},
+{
+"problem_id": "train/algebra/204",
+"subject": "algebra",
+"level": 1,
+"answer": 27,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 300.0,
+"split": "val"
+},
+{
+"problem_id": "train/algebra/21",
+"subject": "algebra",
+"level": 3,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 615.75,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/216",
+"subject": "algebra",
+"level": 4,
+"answer": -3,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 337.0,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/225",
+"subject": "algebra",
+"level": 5,
+"answer": 16,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 546.5,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/229",
+"subject": "algebra",
+"level": 3,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 743.5,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/239",
+"subject": "algebra",
+"level": 1,
+"answer": 1000,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 225.0,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/251",
+"subject": "algebra",
+"level": 5,
+"answer": 10,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 314.25,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/255",
+"subject": "algebra",
+"level": 1,
+"answer": 12,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 374.5,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/262",
+"subject": "algebra",
+"level": 3,
+"answer": 15,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 969.25,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/27",
+"subject": "algebra",
+"level": 3,
+"answer": 40,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 315.0,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/277",
+"subject": "algebra",
+"level": 3,
+"answer": 100,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 500.75,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/280",
+"subject": "algebra",
+"level": 1,
+"answer": 25,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 243.5,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/281",
+"subject": "algebra",
+"level": 2,
+"answer": 5,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 432.25,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/295",
+"subject": "algebra",
+"level": 2,
+"answer": -4,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 259.75,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/296",
+"subject": "algebra",
+"level": 2,
+"answer": 10,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 336.25,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/302",
+"subject": "algebra",
+"level": 2,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 163.5,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/336",
+"subject": "algebra",
+"level": 3,
+"answer": -5,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 339.25,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/349",
+"subject": "algebra",
+"level": 3,
+"answer": -12,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 197.75,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/355",
+"subject": "algebra",
+"level": 5,
+"answer": -8,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 920.25,
+"split": "val"
+},
+{
+"problem_id": "train/algebra/396",
+"subject": "algebra",
+"level": 4,
+"answer": 10,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 253.75,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/397",
+"subject": "algebra",
+"level": 5,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 592.5,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/399",
+"subject": "algebra",
+"level": 4,
+"answer": -400,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 440.25,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/40",
+"subject": "algebra",
+"level": 4,
+"answer": 95,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 313.5,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/403",
+"subject": "algebra",
+"level": 2,
+"answer": 30,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 425.25,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/416",
+"subject": "algebra",
+"level": 2,
+"answer": 15,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 289.5,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/432",
+"subject": "algebra",
+"level": 4,
+"answer": 25,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 438.5,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/439",
+"subject": "algebra",
+"level": 3,
+"answer": 296,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 582.75,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/453",
+"subject": "algebra",
+"level": 3,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 561.75,
+"split": "val"
+},
+{
+"problem_id": "train/algebra/456",
+"subject": "algebra",
+"level": 5,
+"answer": 7,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 957.75,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/472",
+"subject": "algebra",
+"level": 3,
+"answer": -20,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 351.0,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/476",
+"subject": "algebra",
+"level": 4,
+"answer": -1,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 565.0,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/485",
+"subject": "algebra",
+"level": 1,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 261.75,
+"split": "val"
+},
+{
+"problem_id": "train/algebra/498",
+"subject": "algebra",
+"level": 4,
+"answer": 2500,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 308.75,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/503",
+"subject": "algebra",
+"level": 1,
+"answer": 625,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 245.25,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/511",
+"subject": "algebra",
+"level": 4,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 488.75,
+"split": "val"
+},
+{
+"problem_id": "train/algebra/522",
+"subject": "algebra",
+"level": 5,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 832.0,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/532",
+"subject": "algebra",
+"level": 5,
+"answer": 211,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 606.25,
+"split": "val"
+},
+{
+"problem_id": "train/algebra/534",
+"subject": "algebra",
+"level": 3,
+"answer": 9,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 422.25,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/54",
+"subject": "algebra",
+"level": 5,
+"answer": 11,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 412.75,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/547",
+"subject": "algebra",
+"level": 4,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 496.25,
+"split": "val"
+},
+{
+"problem_id": "train/algebra/548",
+"subject": "algebra",
+"level": 4,
+"answer": 5,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 410.75,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/552",
+"subject": "algebra",
+"level": 5,
+"answer": 19,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 845.0,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/556",
+"subject": "algebra",
+"level": 2,
+"answer": 12,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 435.0,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/582",
+"subject": "algebra",
+"level": 2,
+"answer": 400,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 244.25,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/590",
+"subject": "algebra",
+"level": 2,
+"answer": 15,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 336.0,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/602",
+"subject": "algebra",
+"level": 4,
+"answer": 7,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 238.0,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/605",
+"subject": "algebra",
+"level": 2,
+"answer": 22,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 283.25,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/610",
+"subject": "algebra",
+"level": 3,
+"answer": 21,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 238.75,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/622",
+"subject": "algebra",
+"level": 2,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 436.0,
+"split": "val"
+},
+{
+"problem_id": "train/algebra/626",
+"subject": "algebra",
+"level": 4,
+"answer": 20,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 650.25,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/631",
+"subject": "algebra",
+"level": 4,
+"answer": 19,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 372.5,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/636",
+"subject": "algebra",
+"level": 1,
+"answer": 0,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 233.25,
+"split": "val"
+},
+{
+"problem_id": "train/algebra/650",
+"subject": "algebra",
+"level": 3,
+"answer": 49,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 234.75,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/664",
+"subject": "algebra",
+"level": 2,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 293.5,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/672",
+"subject": "algebra",
+"level": 4,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 471.75,
+"split": "val"
+},
+{
+"problem_id": "train/algebra/674",
+"subject": "algebra",
+"level": 2,
+"answer": 81,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 438.25,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/687",
+"subject": "algebra",
+"level": 3,
+"answer": 210,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 236.25,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/7",
+"subject": "algebra",
+"level": 1,
+"answer": 11,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 265.0,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/700",
+"subject": "algebra",
+"level": 2,
+"answer": 60,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 582.75,
+"split": "val"
+},
+{
+"problem_id": "train/algebra/71",
+"subject": "algebra",
+"level": 4,
+"answer": 271,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 470.5,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/723",
+"subject": "algebra",
+"level": 1,
+"answer": 13,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 200.75,
+"split": "val"
+},
+{
+"problem_id": "train/algebra/727",
+"subject": "algebra",
+"level": 4,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 836.25,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/731",
+"subject": "algebra",
+"level": 2,
+"answer": 17,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 290.25,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/736",
+"subject": "algebra",
+"level": 4,
+"answer": 315,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 427.25,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/802",
+"subject": "algebra",
+"level": 4,
+"answer": 13,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 801.5,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/821",
+"subject": "algebra",
+"level": 3,
+"answer": -2,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 265.75,
+"split": "val"
+},
+{
+"problem_id": "train/algebra/839",
+"subject": "algebra",
+"level": 2,
+"answer": 8,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 324.5,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/844",
+"subject": "algebra",
+"level": 2,
+"answer": 100,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 357.75,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/875",
+"subject": "algebra",
+"level": 1,
+"answer": 5,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 307.75,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/883",
+"subject": "algebra",
+"level": 3,
+"answer": -4,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 313.5,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/899",
+"subject": "algebra",
+"level": 3,
+"answer": 24,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 277.75,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/915",
+"subject": "algebra",
+"level": 5,
+"answer": 8,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 686.25,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/926",
+"subject": "algebra",
+"level": 3,
+"answer": 16,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 469.25,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/927",
+"subject": "algebra",
+"level": 5,
+"answer": 153,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 257.0,
+"split": "val"
+},
+{
+"problem_id": "train/algebra/928",
+"subject": "algebra",
+"level": 5,
+"answer": 109,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 695.5,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/943",
+"subject": "algebra",
+"level": 2,
+"answer": 9,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 265.75,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/945",
+"subject": "algebra",
+"level": 5,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 329.75,
+"split": "val"
+},
+{
+"problem_id": "train/algebra/971",
+"subject": "algebra",
+"level": 4,
+"answer": 343,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 384.25,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/978",
+"subject": "algebra",
+"level": 5,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 624.75,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/980",
+"subject": "algebra",
+"level": 2,
+"answer": 32,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 330.25,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/988",
+"subject": "algebra",
+"level": 2,
+"answer": 14,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 309.25,
+"split": "train"
+},
+{
+"problem_id": "train/algebra/990",
+"subject": "algebra",
+"level": 3,
+"answer": 13,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 400.25,
+"split": "test"
+},
+{
+"problem_id": "train/algebra/999",
+"subject": "algebra",
+"level": 4,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 618.25,
+"split": "test"
+},
+{
+"problem_id": "train/counting_and_probability/115",
+"subject": "counting_and_probability",
+"level": 5,
+"answer": 618,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 805.0,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/135",
+"subject": "counting_and_probability",
+"level": 1,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 565.75,
+"split": "val"
+},
+{
+"problem_id": "train/counting_and_probability/138",
+"subject": "counting_and_probability",
+"level": 5,
+"answer": 10,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 419.5,
+"split": "test"
+},
+{
+"problem_id": "train/counting_and_probability/146",
+"subject": "counting_and_probability",
+"level": 3,
+"answer": 145,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 909.0,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/178",
+"subject": "counting_and_probability",
+"level": 3,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 438.0,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/180",
+"subject": "counting_and_probability",
+"level": 5,
+"answer": 5,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 876.75,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/186",
+"subject": "counting_and_probability",
+"level": 2,
+"answer": 60,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 327.25,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/193",
+"subject": "counting_and_probability",
+"level": 5,
+"answer": 144,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 822.75,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/2",
+"subject": "counting_and_probability",
+"level": 3,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 882.5,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/20",
+"subject": "counting_and_probability",
+"level": 4,
+"answer": 40,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 580.5,
+"split": "test"
+},
+{
+"problem_id": "train/counting_and_probability/204",
+"subject": "counting_and_probability",
+"level": 2,
+"answer": 60,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 305.0,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/243",
+"subject": "counting_and_probability",
+"level": 2,
+"answer": 840,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 428.5,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/249",
+"subject": "counting_and_probability",
+"level": 5,
+"answer": 15,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 401.5,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/255",
+"subject": "counting_and_probability",
+"level": 2,
+"answer": 720,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 493.5,
+"split": "val"
+},
+{
+"problem_id": "train/counting_and_probability/26",
+"subject": "counting_and_probability",
+"level": 5,
+"answer": 160,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 561.0,
+"split": "val"
+},
+{
+"problem_id": "train/counting_and_probability/262",
+"subject": "counting_and_probability",
+"level": 1,
+"answer": 300,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 298.5,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/300",
+"subject": "counting_and_probability",
+"level": 3,
+"answer": 90,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 369.0,
+"split": "val"
+},
+{
+"problem_id": "train/counting_and_probability/317",
+"subject": "counting_and_probability",
+"level": 4,
+"answer": 15,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 362.0,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/329",
+"subject": "counting_and_probability",
+"level": 5,
+"answer": 432,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 746.25,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/341",
+"subject": "counting_and_probability",
+"level": 5,
+"answer": 968,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 848.0,
+"split": "test"
+},
+{
+"problem_id": "train/counting_and_probability/347",
+"subject": "counting_and_probability",
+"level": 5,
+"answer": 728,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 442.0,
+"split": "test"
+},
+{
+"problem_id": "train/counting_and_probability/366",
+"subject": "counting_and_probability",
+"level": 5,
+"answer": 351,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 907.75,
+"split": "test"
+},
+{
+"problem_id": "train/counting_and_probability/369",
+"subject": "counting_and_probability",
+"level": 5,
+"answer": 298,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 662.0,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/394",
+"subject": "counting_and_probability",
+"level": 5,
+"answer": 172,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 671.25,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/399",
+"subject": "counting_and_probability",
+"level": 5,
+"answer": 515,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 966.75,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/409",
+"subject": "counting_and_probability",
+"level": 5,
+"answer": 216,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 743.25,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/41",
+"subject": "counting_and_probability",
+"level": 2,
+"answer": 2674,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 489.0,
+"split": "test"
+},
+{
+"problem_id": "train/counting_and_probability/417",
+"subject": "counting_and_probability",
+"level": 5,
+"answer": 76,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 910.5,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/423",
+"subject": "counting_and_probability",
+"level": 5,
+"answer": 252,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 582.25,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/444",
+"subject": "counting_and_probability",
+"level": 5,
+"answer": 351,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 598.0,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/452",
+"subject": "counting_and_probability",
+"level": 5,
+"answer": 8,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 673.5,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/466",
+"subject": "counting_and_probability",
+"level": 2,
+"answer": 3214,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 416.5,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/470",
+"subject": "counting_and_probability",
+"level": 2,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 1006.0,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/489",
+"subject": "counting_and_probability",
+"level": 2,
+"answer": 45,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 361.5,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/497",
+"subject": "counting_and_probability",
+"level": 1,
+"answer": 7,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 345.0,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/505",
+"subject": "counting_and_probability",
+"level": 3,
+"answer": 750,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 474.0,
+"split": "test"
+},
+{
+"problem_id": "train/counting_and_probability/514",
+"subject": "counting_and_probability",
+"level": 4,
+"answer": 180,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 356.5,
+"split": "test"
+},
+{
+"problem_id": "train/counting_and_probability/518",
+"subject": "counting_and_probability",
+"level": 2,
+"answer": 126,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 477.0,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/535",
+"subject": "counting_and_probability",
+"level": 4,
+"answer": 36,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 423.5,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/548",
+"subject": "counting_and_probability",
+"level": 5,
+"answer": 252,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 523.0,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/556",
+"subject": "counting_and_probability",
+"level": 2,
+"answer": 41,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 342.0,
+"split": "test"
+},
+{
+"problem_id": "train/counting_and_probability/558",
+"subject": "counting_and_probability",
+"level": 2,
+"answer": 8,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 211.0,
+"split": "test"
+},
+{
+"problem_id": "train/counting_and_probability/59",
+"subject": "counting_and_probability",
+"level": 5,
+"answer": 36,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 954.0,
+"split": "val"
+},
+{
+"problem_id": "train/counting_and_probability/593",
+"subject": "counting_and_probability",
+"level": 4,
+"answer": 24,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 899.0,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/600",
+"subject": "counting_and_probability",
+"level": 3,
+"answer": 1512,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 378.25,
+"split": "test"
+},
+{
+"problem_id": "train/counting_and_probability/633",
+"subject": "counting_and_probability",
+"level": 4,
+"answer": 56,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 637.25,
+"split": "test"
+},
+{
+"problem_id": "train/counting_and_probability/636",
+"subject": "counting_and_probability",
+"level": 2,
+"answer": 16,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 206.5,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/656",
+"subject": "counting_and_probability",
+"level": 3,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 834.75,
+"split": "val"
+},
+{
+"problem_id": "train/counting_and_probability/680",
+"subject": "counting_and_probability",
+"level": 1,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 356.5,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/70",
+"subject": "counting_and_probability",
+"level": 5,
+"answer": 200,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 860.5,
+"split": "val"
+},
+{
+"problem_id": "train/counting_and_probability/716",
+"subject": "counting_and_probability",
+"level": 5,
+"answer": 41,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 480.0,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/721",
+"subject": "counting_and_probability",
+"level": 4,
+"answer": 2838,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 490.0,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/734",
+"subject": "counting_and_probability",
+"level": 4,
+"answer": 10500,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 630.75,
+"split": "test"
+},
+{
+"problem_id": "train/counting_and_probability/736",
+"subject": "counting_and_probability",
+"level": 2,
+"answer": 15,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 584.0,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/766",
+"subject": "counting_and_probability",
+"level": 2,
+"answer": 60,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 394.5,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/768",
+"subject": "counting_and_probability",
+"level": 4,
+"answer": 24,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 580.75,
+"split": "train"
+},
+{
+"problem_id": "train/counting_and_probability/94",
+"subject": "counting_and_probability",
+"level": 1,
+"answer": 900,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 214.5,
+"split": "train"
+},
+{
+"problem_id": "train/geometry/123",
+"subject": "geometry",
+"level": 1,
+"answer": 12,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 505.75,
+"split": "train"
+},
+{
+"problem_id": "train/geometry/13",
+"subject": "geometry",
+"level": 5,
+"answer": 98,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 732.0,
+"split": "val"
+},
+{
+"problem_id": "train/geometry/17",
+"subject": "geometry",
+"level": 5,
+"answer": 240,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 318.75,
+"split": "train"
+},
+{
+"problem_id": "train/geometry/176",
+"subject": "geometry",
+"level": 5,
+"answer": 1363,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 979.75,
+"split": "test"
+},
+{
+"problem_id": "train/geometry/201",
+"subject": "geometry",
+"level": 4,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 600.0,
+"split": "train"
+},
+{
+"problem_id": "train/geometry/223",
+"subject": "geometry",
+"level": 3,
+"answer": 120,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 356.0,
+"split": "train"
+},
+{
+"problem_id": "train/geometry/250",
+"subject": "geometry",
+"level": 5,
+"answer": 108,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 358.5,
+"split": "train"
+},
+{
+"problem_id": "train/geometry/269",
+"subject": "geometry",
+"level": 5,
+"answer": 12,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 826.75,
+"split": "train"
+},
+{
+"problem_id": "train/geometry/301",
+"subject": "geometry",
+"level": 5,
+"answer": 32,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 565.5,
+"split": "test"
+},
+{
+"problem_id": "train/geometry/344",
+"subject": "geometry",
+"level": 2,
+"answer": 12,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 313.5,
+"split": "train"
+},
+{
+"problem_id": "train/geometry/348",
+"subject": "geometry",
+"level": 5,
+"answer": 72,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 730.25,
+"split": "test"
+},
+{
+"problem_id": "train/geometry/384",
+"subject": "geometry",
+"level": 5,
+"answer": 7,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 851.25,
+"split": "train"
+},
+{
+"problem_id": "train/geometry/417",
+"subject": "geometry",
+"level": 5,
+"answer": 117,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 798.75,
+"split": "train"
+},
+{
+"problem_id": "train/geometry/428",
+"subject": "geometry",
+"level": 5,
+"answer": 997,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 682.5,
+"split": "train"
+},
+{
+"problem_id": "train/geometry/444",
+"subject": "geometry",
+"level": 5,
+"answer": 118,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 516.75,
+"split": "train"
+},
+{
+"problem_id": "train/geometry/459",
+"subject": "geometry",
+"level": 5,
+"answer": 101,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 647.5,
+"split": "val"
+},
+{
+"problem_id": "train/geometry/478",
+"subject": "geometry",
+"level": 5,
+"answer": 17,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 633.75,
+"split": "train"
+},
+{
+"problem_id": "train/geometry/485",
+"subject": "geometry",
+"level": 5,
+"answer": 86,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 488.75,
+"split": "train"
+},
+{
+"problem_id": "train/geometry/489",
+"subject": "geometry",
+"level": 5,
+"answer": 293,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 736.25,
+"split": "train"
+},
+{
+"problem_id": "train/geometry/492",
+"subject": "geometry",
+"level": 5,
+"answer": 150,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 805.0,
+"split": "val"
+},
+{
+"problem_id": "train/geometry/501",
+"subject": "geometry",
+"level": 5,
+"answer": 183,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 879.25,
+"split": "train"
+},
+{
+"problem_id": "train/geometry/511",
+"subject": "geometry",
+"level": 5,
+"answer": 504,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 292.5,
+"split": "val"
+},
+{
+"problem_id": "train/geometry/524",
+"subject": "geometry",
+"level": 5,
+"answer": 676,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 1024.0,
+"split": "train"
+},
+{
+"problem_id": "train/geometry/529",
+"subject": "geometry",
+"level": 5,
+"answer": 57,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 800.75,
+"split": "train"
+},
+{
+"problem_id": "train/geometry/533",
+"subject": "geometry",
+"level": 5,
+"answer": 143,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 904.25,
+"split": "val"
+},
+{
+"problem_id": "train/geometry/537",
+"subject": "geometry",
+"level": 5,
+"answer": 56,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 1005.5,
+"split": "train"
+},
+{
+"problem_id": "train/geometry/543",
+"subject": "geometry",
+"level": 5,
+"answer": 53,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 457.25,
+"split": "test"
+},
+{
+"problem_id": "train/geometry/590",
+"subject": "geometry",
+"level": 5,
+"answer": 128,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 776.75,
+"split": "val"
+},
+{
+"problem_id": "train/geometry/600",
+"subject": "geometry",
+"level": 5,
+"answer": 13,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 739.25,
+"split": "train"
+},
+{
+"problem_id": "train/geometry/617",
+"subject": "geometry",
+"level": 5,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 848.25,
+"split": "test"
+},
+{
+"problem_id": "train/geometry/638",
+"subject": "geometry",
+"level": 4,
+"answer": 40,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 665.5,
+"split": "train"
+},
+{
+"problem_id": "train/geometry/668",
+"subject": "geometry",
+"level": 4,
+"answer": 40,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 876.25,
+"split": "train"
+},
+{
+"problem_id": "train/geometry/694",
+"subject": "geometry",
+"level": 4,
+"answer": 19,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 415.5,
+"split": "val"
+},
+{
+"problem_id": "train/geometry/706",
+"subject": "geometry",
+"level": 3,
+"answer": 16,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 508.25,
+"split": "val"
+},
+{
+"problem_id": "train/geometry/713",
+"subject": "geometry",
+"level": 3,
+"answer": 13,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 492.0,
+"split": "val"
+},
+{
+"problem_id": "train/geometry/719",
+"subject": "geometry",
+"level": 4,
+"answer": 160,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 490.75,
+"split": "val"
+},
+{
+"problem_id": "train/geometry/74",
+"subject": "geometry",
+"level": 4,
+"answer": 8,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 459.0,
+"split": "train"
+},
+{
+"problem_id": "train/geometry/773",
+"subject": "geometry",
+"level": 3,
+"answer": 100,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 688.75,
+"split": "val"
+},
+{
+"problem_id": "train/geometry/813",
+"subject": "geometry",
+"level": 4,
+"answer": 7,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 720.75,
+"split": "train"
+},
+{
+"problem_id": "train/geometry/823",
+"subject": "geometry",
+"level": 5,
+"answer": 50,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 1024.0,
+"split": "test"
+},
+{
+"problem_id": "train/geometry/847",
+"subject": "geometry",
+"level": 5,
+"answer": 13,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 333.0,
+"split": "val"
+},
+{
+"problem_id": "train/geometry/849",
+"subject": "geometry",
+"level": 3,
+"answer": 96,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 242.0,
+"split": "val"
+},
+{
+"problem_id": "train/geometry/856",
+"subject": "geometry",
+"level": 1,
+"answer": 1000,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 350.0,
+"split": "train"
+},
+{
+"problem_id": "train/geometry/869",
+"subject": "geometry",
+"level": 2,
+"answer": 8,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 462.0,
+"split": "train"
+},
+{
+"problem_id": "train/geometry/9",
+"subject": "geometry",
+"level": 4,
+"answer": 15,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 616.25,
+"split": "train"
+},
+{
+"problem_id": "train/geometry/94",
+"subject": "geometry",
+"level": 5,
+"answer": 21,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 700.25,
+"split": "train"
+},
+{
+"problem_id": "train/geometry/97",
+"subject": "geometry",
+"level": 4,
+"answer": 64,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 500.0,
+"split": "test"
+},
+{
+"problem_id": "train/intermediate_algebra/100",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 664.5,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/102",
+"subject": "intermediate_algebra",
+"level": 1,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 565.75,
+"split": "test"
+},
+{
+"problem_id": "train/intermediate_algebra/1021",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 1017.0,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/1028",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": -400,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 1024.0,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/1041",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 729,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 482.25,
+"split": "val"
+},
+{
+"problem_id": "train/intermediate_algebra/1053",
+"subject": "intermediate_algebra",
+"level": 2,
+"answer": 8,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 328.0,
+"split": "test"
+},
+{
+"problem_id": "train/intermediate_algebra/106",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 0,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 648.5,
+"split": "test"
+},
+{
+"problem_id": "train/intermediate_algebra/1068",
+"subject": "intermediate_algebra",
+"level": 3,
+"answer": 326,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 587.25,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/1078",
+"subject": "intermediate_algebra",
+"level": 1,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 232.0,
+"split": "val"
+},
+{
+"problem_id": "train/intermediate_algebra/110",
+"subject": "intermediate_algebra",
+"level": 3,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 569.25,
+"split": "val"
+},
+{
+"problem_id": "train/intermediate_algebra/1109",
+"subject": "intermediate_algebra",
+"level": 2,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 382.0,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/1126",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 8,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 535.75,
+"split": "test"
+},
+{
+"problem_id": "train/intermediate_algebra/1144",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": -26,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 686.25,
+"split": "val"
+},
+{
+"problem_id": "train/intermediate_algebra/1162",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 64,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 668.5,
+"split": "test"
+},
+{
+"problem_id": "train/intermediate_algebra/1187",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 9,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 888.0,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/1203",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": -3,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 927.25,
+"split": "val"
+},
+{
+"problem_id": "train/intermediate_algebra/1217",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 936,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 895.75,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/1219",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 157,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 976.25,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/1227",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 5898,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 747.0,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/123",
+"subject": "intermediate_algebra",
+"level": 3,
+"answer": 24,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 412.75,
+"split": "test"
+},
+{
+"problem_id": "train/intermediate_algebra/1232",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 1921,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 988.0,
+"split": "val"
+},
+{
+"problem_id": "train/intermediate_algebra/1233",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 88352,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 842.75,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/1235",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 126,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 931.0,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/1246",
+"subject": "intermediate_algebra",
+"level": 1,
+"answer": 20,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 235.25,
+"split": "test"
+},
+{
+"problem_id": "train/intermediate_algebra/1252",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 334,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 943.0,
+"split": "test"
+},
+{
+"problem_id": "train/intermediate_algebra/1255",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 16,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 569.25,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/1289",
+"subject": "intermediate_algebra",
+"level": 1,
+"answer": 13,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 346.0,
+"split": "val"
+},
+{
+"problem_id": "train/intermediate_algebra/164",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 991.5,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/190",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 16,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 845.25,
+"split": "test"
+},
+{
+"problem_id": "train/intermediate_algebra/196",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 31,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 682.75,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/208",
+"subject": "intermediate_algebra",
+"level": 2,
+"answer": 0,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 471.0,
+"split": "test"
+},
+{
+"problem_id": "train/intermediate_algebra/216",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 837.75,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/240",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 9,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 822.0,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/247",
+"subject": "intermediate_algebra",
+"level": 2,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 570.5,
+"split": "val"
+},
+{
+"problem_id": "train/intermediate_algebra/262",
+"subject": "intermediate_algebra",
+"level": 2,
+"answer": 5,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 729.75,
+"split": "val"
+},
+{
+"problem_id": "train/intermediate_algebra/264",
+"subject": "intermediate_algebra",
+"level": 1,
+"answer": 869,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 504.0,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/265",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 5,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 1024.0,
+"split": "val"
+},
+{
+"problem_id": "train/intermediate_algebra/292",
+"subject": "intermediate_algebra",
+"level": 3,
+"answer": 14,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 892.25,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/299",
+"subject": "intermediate_algebra",
+"level": 3,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 964.25,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/30",
+"subject": "intermediate_algebra",
+"level": 1,
+"answer": 5000,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 529.75,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/307",
+"subject": "intermediate_algebra",
+"level": 2,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 634.75,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/312",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 254,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 852.0,
+"split": "val"
+},
+{
+"problem_id": "train/intermediate_algebra/320",
+"subject": "intermediate_algebra",
+"level": 3,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 746.75,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/328",
+"subject": "intermediate_algebra",
+"level": 3,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 530.75,
+"split": "test"
+},
+{
+"problem_id": "train/intermediate_algebra/350",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 65,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 866.5,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/377",
+"subject": "intermediate_algebra",
+"level": 3,
+"answer": 5,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 1024.0,
+"split": "val"
+},
+{
+"problem_id": "train/intermediate_algebra/389",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 0,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 473.75,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/425",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 10,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 707.5,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/426",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 47,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 692.25,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/451",
+"subject": "intermediate_algebra",
+"level": 3,
+"answer": 117,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 516.75,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/500",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 10,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 563.0,
+"split": "val"
+},
+{
+"problem_id": "train/intermediate_algebra/505",
+"subject": "intermediate_algebra",
+"level": 3,
+"answer": 25,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 498.0,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/510",
+"subject": "intermediate_algebra",
+"level": 3,
+"answer": 154,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 1024.0,
+"split": "val"
+},
+{
+"problem_id": "train/intermediate_algebra/531",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 1970,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 420.25,
+"split": "val"
+},
+{
+"problem_id": "train/intermediate_algebra/535",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 58,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 788.0,
+"split": "test"
+},
+{
+"problem_id": "train/intermediate_algebra/547",
+"subject": "intermediate_algebra",
+"level": 3,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 306.0,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/561",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 805.75,
+"split": "val"
+},
+{
+"problem_id": "train/intermediate_algebra/562",
+"subject": "intermediate_algebra",
+"level": 3,
+"answer": 92,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 763.25,
+"split": "val"
+},
+{
+"problem_id": "train/intermediate_algebra/581",
+"subject": "intermediate_algebra",
+"level": 3,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 735.5,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/586",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 202,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 1002.0,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/595",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 684.75,
+"split": "test"
+},
+{
+"problem_id": "train/intermediate_algebra/6",
+"subject": "intermediate_algebra",
+"level": 2,
+"answer": 12,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 604.75,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/603",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 18,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 1004.0,
+"split": "val"
+},
+{
+"problem_id": "train/intermediate_algebra/608",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 499477,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 848.5,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/611",
+"subject": "intermediate_algebra",
+"level": 2,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 772.25,
+"split": "val"
+},
+{
+"problem_id": "train/intermediate_algebra/612",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 9,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 701.75,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/622",
+"subject": "intermediate_algebra",
+"level": 3,
+"answer": 31,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 873.0,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/634",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 598.0,
+"split": "test"
+},
+{
+"problem_id": "train/intermediate_algebra/650",
+"subject": "intermediate_algebra",
+"level": 3,
+"answer": -1,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 482.5,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/66",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 8,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 790.75,
+"split": "val"
+},
+{
+"problem_id": "train/intermediate_algebra/665",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 3027,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 914.5,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/667",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 198,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 776.5,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/67",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 1004.0,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/673",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 10000000,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 960.5,
+"split": "test"
+},
+{
+"problem_id": "train/intermediate_algebra/690",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 722,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 677.5,
+"split": "test"
+},
+{
+"problem_id": "train/intermediate_algebra/692",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 399,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 993.75,
+"split": "test"
+},
+{
+"problem_id": "train/intermediate_algebra/716",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 855.25,
+"split": "val"
+},
+{
+"problem_id": "train/intermediate_algebra/724",
+"subject": "intermediate_algebra",
+"level": 2,
+"answer": 17,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 681.75,
+"split": "test"
+},
+{
+"problem_id": "train/intermediate_algebra/734",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 897.25,
+"split": "val"
+},
+{
+"problem_id": "train/intermediate_algebra/736",
+"subject": "intermediate_algebra",
+"level": 2,
+"answer": 7,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 846.25,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/739",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": -37,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 844.5,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/744",
+"subject": "intermediate_algebra",
+"level": 2,
+"answer": 24,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 463.75,
+"split": "test"
+},
+{
+"problem_id": "train/intermediate_algebra/748",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 1014.0,
+"split": "val"
+},
+{
+"problem_id": "train/intermediate_algebra/781",
+"subject": "intermediate_algebra",
+"level": 3,
+"answer": 50,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 435.0,
+"split": "test"
+},
+{
+"problem_id": "train/intermediate_algebra/795",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 744.25,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/797",
+"subject": "intermediate_algebra",
+"level": 2,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 624.5,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/825",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 924.0,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/844",
+"subject": "intermediate_algebra",
+"level": 3,
+"answer": 3025,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 565.5,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/864",
+"subject": "intermediate_algebra",
+"level": 2,
+"answer": 169,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 451.0,
+"split": "val"
+},
+{
+"problem_id": "train/intermediate_algebra/896",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 10,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 617.25,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/897",
+"subject": "intermediate_algebra",
+"level": 4,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 927.25,
+"split": "val"
+},
+{
+"problem_id": "train/intermediate_algebra/973",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 490,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 985.25,
+"split": "train"
+},
+{
+"problem_id": "train/intermediate_algebra/995",
+"subject": "intermediate_algebra",
+"level": 5,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 848.0,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/111",
+"subject": "number_theory",
+"level": 5,
+"answer": 12,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 643.75,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/113",
+"subject": "number_theory",
+"level": 2,
+"answer": 90,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 505.25,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/12",
+"subject": "number_theory",
+"level": 3,
+"answer": 9981,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 441.75,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/123",
+"subject": "number_theory",
+"level": 5,
+"answer": 37,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 870.0,
+"split": "test"
+},
+{
+"problem_id": "train/number_theory/131",
+"subject": "number_theory",
+"level": 4,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 668.75,
+"split": "val"
+},
+{
+"problem_id": "train/number_theory/132",
+"subject": "number_theory",
+"level": 2,
+"answer": 1331,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 474.5,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/133",
+"subject": "number_theory",
+"level": 1,
+"answer": 23,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 201.5,
+"split": "test"
+},
+{
+"problem_id": "train/number_theory/150",
+"subject": "number_theory",
+"level": 5,
+"answer": 25,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 647.5,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/157",
+"subject": "number_theory",
+"level": 4,
+"answer": 808,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 698.75,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/176",
+"subject": "number_theory",
+"level": 3,
+"answer": 2563,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 366.0,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/178",
+"subject": "number_theory",
+"level": 2,
+"answer": 29,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 689.75,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/182",
+"subject": "number_theory",
+"level": 1,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 333.75,
+"split": "test"
+},
+{
+"problem_id": "train/number_theory/190",
+"subject": "number_theory",
+"level": 1,
+"answer": 31,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 645.0,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/193",
+"subject": "number_theory",
+"level": 4,
+"answer": 10,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 693.75,
+"split": "test"
+},
+{
+"problem_id": "train/number_theory/196",
+"subject": "number_theory",
+"level": 4,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 633.5,
+"split": "val"
+},
+{
+"problem_id": "train/number_theory/203",
+"subject": "number_theory",
+"level": 2,
+"answer": 18,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 431.75,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/223",
+"subject": "number_theory",
+"level": 2,
+"answer": 70,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 261.5,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/230",
+"subject": "number_theory",
+"level": 3,
+"answer": 13,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 499.75,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/239",
+"subject": "number_theory",
+"level": 3,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 221.0,
+"split": "test"
+},
+{
+"problem_id": "train/number_theory/243",
+"subject": "number_theory",
+"level": 2,
+"answer": 2019,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 913.25,
+"split": "val"
+},
+{
+"problem_id": "train/number_theory/250",
+"subject": "number_theory",
+"level": 2,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 526.75,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/254",
+"subject": "number_theory",
+"level": 5,
+"answer": 5,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 449.25,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/256",
+"subject": "number_theory",
+"level": 3,
+"answer": 7,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 432.0,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/258",
+"subject": "number_theory",
+"level": 5,
+"answer": -1011,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 522.75,
+"split": "val"
+},
+{
+"problem_id": "train/number_theory/264",
+"subject": "number_theory",
+"level": 4,
+"answer": 13,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 790.0,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/270",
+"subject": "number_theory",
+"level": 5,
+"answer": 61,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 386.0,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/275",
+"subject": "number_theory",
+"level": 5,
+"answer": 59,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 780.5,
+"split": "test"
+},
+{
+"problem_id": "train/number_theory/288",
+"subject": "number_theory",
+"level": 4,
+"answer": 8,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 675.25,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/294",
+"subject": "number_theory",
+"level": 5,
+"answer": 14,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 943.75,
+"split": "val"
+},
+{
+"problem_id": "train/number_theory/302",
+"subject": "number_theory",
+"level": 4,
+"answer": 1125,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 504.25,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/314",
+"subject": "number_theory",
+"level": 2,
+"answer": 1023,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 269.75,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/332",
+"subject": "number_theory",
+"level": 4,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 932.25,
+"split": "test"
+},
+{
+"problem_id": "train/number_theory/335",
+"subject": "number_theory",
+"level": 4,
+"answer": 11,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 359.75,
+"split": "test"
+},
+{
+"problem_id": "train/number_theory/336",
+"subject": "number_theory",
+"level": 3,
+"answer": 7020,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 437.5,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/340",
+"subject": "number_theory",
+"level": 4,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 394.25,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/357",
+"subject": "number_theory",
+"level": 4,
+"answer": 67,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 800.5,
+"split": "val"
+},
+{
+"problem_id": "train/number_theory/362",
+"subject": "number_theory",
+"level": 3,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 595.5,
+"split": "val"
+},
+{
+"problem_id": "train/number_theory/377",
+"subject": "number_theory",
+"level": 4,
+"answer": 109,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 456.75,
+"split": "test"
+},
+{
+"problem_id": "train/number_theory/383",
+"subject": "number_theory",
+"level": 3,
+"answer": 973,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 692.25,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/393",
+"subject": "number_theory",
+"level": 4,
+"answer": 47,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 896.5,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/402",
+"subject": "number_theory",
+"level": 4,
+"answer": 7,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 627.75,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/419",
+"subject": "number_theory",
+"level": 2,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 443.0,
+"split": "val"
+},
+{
+"problem_id": "train/number_theory/435",
+"subject": "number_theory",
+"level": 1,
+"answer": 73,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 399.5,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/437",
+"subject": "number_theory",
+"level": 2,
+"answer": 10,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 486.75,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/439",
+"subject": "number_theory",
+"level": 3,
+"answer": 353,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 284.75,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/451",
+"subject": "number_theory",
+"level": 3,
+"answer": 71,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 741.75,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/461",
+"subject": "number_theory",
+"level": 5,
+"answer": 50,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 511.25,
+"split": "val"
+},
+{
+"problem_id": "train/number_theory/471",
+"subject": "number_theory",
+"level": 2,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 297.0,
+"split": "test"
+},
+{
+"problem_id": "train/number_theory/473",
+"subject": "number_theory",
+"level": 4,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 645.75,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/482",
+"subject": "number_theory",
+"level": 4,
+"answer": 123,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 730.5,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/510",
+"subject": "number_theory",
+"level": 2,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 646.25,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/539",
+"subject": "number_theory",
+"level": 3,
+"answer": 24,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 315.25,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/56",
+"subject": "number_theory",
+"level": 2,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 436.75,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/561",
+"subject": "number_theory",
+"level": 5,
+"answer": 588,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 915.25,
+"split": "val"
+},
+{
+"problem_id": "train/number_theory/563",
+"subject": "number_theory",
+"level": 5,
+"answer": 112,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 781.0,
+"split": "test"
+},
+{
+"problem_id": "train/number_theory/566",
+"subject": "number_theory",
+"level": 5,
+"answer": 184,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 777.5,
+"split": "val"
+},
+{
+"problem_id": "train/number_theory/574",
+"subject": "number_theory",
+"level": 5,
+"answer": 40,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 616.25,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/575",
+"subject": "number_theory",
+"level": 5,
+"answer": 589,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 562.5,
+"split": "test"
+},
+{
+"problem_id": "train/number_theory/587",
+"subject": "number_theory",
+"level": 5,
+"answer": 180,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 946.0,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/590",
+"subject": "number_theory",
+"level": 5,
+"answer": 784,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 978.0,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/597",
+"subject": "number_theory",
+"level": 5,
+"answer": 120,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 719.0,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/602",
+"subject": "number_theory",
+"level": 5,
+"answer": 384,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 928.5,
+"split": "test"
+},
+{
+"problem_id": "train/number_theory/612",
+"subject": "number_theory",
+"level": 5,
+"answer": 865,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 904.75,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/614",
+"subject": "number_theory",
+"level": 5,
+"answer": 63,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 935.75,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/616",
+"subject": "number_theory",
+"level": 5,
+"answer": 539,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 718.75,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/618",
+"subject": "number_theory",
+"level": 5,
+"answer": 375,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 588.0,
+"split": "val"
+},
+{
+"problem_id": "train/number_theory/63",
+"subject": "number_theory",
+"level": 4,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 479.25,
+"split": "test"
+},
+{
+"problem_id": "train/number_theory/632",
+"subject": "number_theory",
+"level": 5,
+"answer": 937,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 755.5,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/634",
+"subject": "number_theory",
+"level": 5,
+"answer": 749,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 979.5,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/640",
+"subject": "number_theory",
+"level": 5,
+"answer": 71,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 922.75,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/653",
+"subject": "number_theory",
+"level": 5,
+"answer": 9,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 979.75,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/657",
+"subject": "number_theory",
+"level": 5,
+"answer": 1024,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 945.5,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/660",
+"subject": "number_theory",
+"level": 5,
+"answer": 76,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 586.75,
+"split": "val"
+},
+{
+"problem_id": "train/number_theory/672",
+"subject": "number_theory",
+"level": 5,
+"answer": 12,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 1014.5,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/674",
+"subject": "number_theory",
+"level": 5,
+"answer": 255,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 692.0,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/676",
+"subject": "number_theory",
+"level": 5,
+"answer": 387,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 830.5,
+"split": "test"
+},
+{
+"problem_id": "train/number_theory/689",
+"subject": "number_theory",
+"level": 5,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 644.5,
+"split": "test"
+},
+{
+"problem_id": "train/number_theory/692",
+"subject": "number_theory",
+"level": 4,
+"answer": 20,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 535.0,
+"split": "test"
+},
+{
+"problem_id": "train/number_theory/701",
+"subject": "number_theory",
+"level": 3,
+"answer": 173,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 439.25,
+"split": "val"
+},
+{
+"problem_id": "train/number_theory/707",
+"subject": "number_theory",
+"level": 3,
+"answer": 85,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 529.0,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/709",
+"subject": "number_theory",
+"level": 1,
+"answer": 120,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 396.75,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/755",
+"subject": "number_theory",
+"level": 4,
+"answer": 858,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 458.5,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/767",
+"subject": "number_theory",
+"level": 2,
+"answer": 119,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 901.5,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/774",
+"subject": "number_theory",
+"level": 2,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 504.0,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/777",
+"subject": "number_theory",
+"level": 3,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 530.25,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/778",
+"subject": "number_theory",
+"level": 4,
+"answer": 96,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 498.75,
+"split": "val"
+},
+{
+"problem_id": "train/number_theory/784",
+"subject": "number_theory",
+"level": 5,
+"answer": 0,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 893.25,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/787",
+"subject": "number_theory",
+"level": 5,
+"answer": 5,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 747.5,
+"split": "test"
+},
+{
+"problem_id": "train/number_theory/803",
+"subject": "number_theory",
+"level": 4,
+"answer": 22,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 608.0,
+"split": "val"
+},
+{
+"problem_id": "train/number_theory/809",
+"subject": "number_theory",
+"level": 2,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 353.75,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/836",
+"subject": "number_theory",
+"level": 4,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 625.0,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/842",
+"subject": "number_theory",
+"level": 5,
+"answer": 5,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 542.5,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/861",
+"subject": "number_theory",
+"level": 2,
+"answer": 2149,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 366.25,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/868",
+"subject": "number_theory",
+"level": 1,
+"answer": 7,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 257.25,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/88",
+"subject": "number_theory",
+"level": 1,
+"answer": 88,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 507.5,
+"split": "train"
+},
+{
+"problem_id": "train/number_theory/92",
+"subject": "number_theory",
+"level": 2,
+"answer": 8,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 608.0,
+"split": "test"
+},
+{
+"problem_id": "train/number_theory/99",
+"subject": "number_theory",
+"level": 3,
+"answer": 522,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 615.5,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/1",
+"subject": "prealgebra",
+"level": 1,
+"answer": 64,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 255.0,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/1006",
+"subject": "prealgebra",
+"level": 2,
+"answer": 8,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 292.0,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/1014",
+"subject": "prealgebra",
+"level": 5,
+"answer": 49,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 395.0,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/1059",
+"subject": "prealgebra",
+"level": 5,
+"answer": 32,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 361.0,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/1081",
+"subject": "prealgebra",
+"level": 5,
+"answer": 17,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 444.75,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/1083",
+"subject": "prealgebra",
+"level": 5,
+"answer": 16,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 329.5,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/1098",
+"subject": "prealgebra",
+"level": 5,
+"answer": 133,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 424.25,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/1102",
+"subject": "prealgebra",
+"level": 4,
+"answer": 21,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 367.0,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/1111",
+"subject": "prealgebra",
+"level": 1,
+"answer": 60,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 501.25,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/1121",
+"subject": "prealgebra",
+"level": 1,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 208.25,
+"split": "test"
+},
+{
+"problem_id": "train/prealgebra/1135",
+"subject": "prealgebra",
+"level": 4,
+"answer": 63,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 304.75,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/1153",
+"subject": "prealgebra",
+"level": 1,
+"answer": 8,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 513.75,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/1182",
+"subject": "prealgebra",
+"level": 2,
+"answer": 64,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 159.75,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/1197",
+"subject": "prealgebra",
+"level": 3,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 333.0,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/122",
+"subject": "prealgebra",
+"level": 4,
+"answer": 10700,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 295.75,
+"split": "val"
+},
+{
+"problem_id": "train/prealgebra/125",
+"subject": "prealgebra",
+"level": 5,
+"answer": 12,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 501.75,
+"split": "test"
+},
+{
+"problem_id": "train/prealgebra/126",
+"subject": "prealgebra",
+"level": 3,
+"answer": 1500,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 453.0,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/131",
+"subject": "prealgebra",
+"level": 1,
+"answer": 289,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 213.0,
+"split": "val"
+},
+{
+"problem_id": "train/prealgebra/133",
+"subject": "prealgebra",
+"level": 5,
+"answer": -6,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 338.0,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/137",
+"subject": "prealgebra",
+"level": 5,
+"answer": 27,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 358.25,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/141",
+"subject": "prealgebra",
+"level": 3,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 335.75,
+"split": "val"
+},
+{
+"problem_id": "train/prealgebra/15",
+"subject": "prealgebra",
+"level": 4,
+"answer": -14,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 804.0,
+"split": "test"
+},
+{
+"problem_id": "train/prealgebra/160",
+"subject": "prealgebra",
+"level": 3,
+"answer": 10,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 315.25,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/168",
+"subject": "prealgebra",
+"level": 2,
+"answer": 150,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 346.25,
+"split": "test"
+},
+{
+"problem_id": "train/prealgebra/170",
+"subject": "prealgebra",
+"level": 5,
+"answer": 240,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 446.0,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/192",
+"subject": "prealgebra",
+"level": 2,
+"answer": 50,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 299.5,
+"split": "test"
+},
+{
+"problem_id": "train/prealgebra/199",
+"subject": "prealgebra",
+"level": 3,
+"answer": 15,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 447.0,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/219",
+"subject": "prealgebra",
+"level": 3,
+"answer": 290,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 308.0,
+"split": "test"
+},
+{
+"problem_id": "train/prealgebra/223",
+"subject": "prealgebra",
+"level": 2,
+"answer": 12,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 239.25,
+"split": "val"
+},
+{
+"problem_id": "train/prealgebra/242",
+"subject": "prealgebra",
+"level": 4,
+"answer": 9,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 440.5,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/266",
+"subject": "prealgebra",
+"level": 4,
+"answer": 120,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 412.75,
+"split": "test"
+},
+{
+"problem_id": "train/prealgebra/282",
+"subject": "prealgebra",
+"level": 3,
+"answer": 300,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 270.0,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/287",
+"subject": "prealgebra",
+"level": 4,
+"answer": 13,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 416.5,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/30",
+"subject": "prealgebra",
+"level": 3,
+"answer": 12,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 446.0,
+"split": "val"
+},
+{
+"problem_id": "train/prealgebra/335",
+"subject": "prealgebra",
+"level": 3,
+"answer": 150,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 271.25,
+"split": "val"
+},
+{
+"problem_id": "train/prealgebra/345",
+"subject": "prealgebra",
+"level": 4,
+"answer": 14,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 946.5,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/365",
+"subject": "prealgebra",
+"level": 5,
+"answer": 30,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 675.0,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/372",
+"subject": "prealgebra",
+"level": 4,
+"answer": 15,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 547.25,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/398",
+"subject": "prealgebra",
+"level": 4,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 384.25,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/411",
+"subject": "prealgebra",
+"level": 2,
+"answer": 11,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 263.75,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/415",
+"subject": "prealgebra",
+"level": 1,
+"answer": 110,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 199.75,
+"split": "val"
+},
+{
+"problem_id": "train/prealgebra/42",
+"subject": "prealgebra",
+"level": 1,
+"answer": 20,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 234.75,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/430",
+"subject": "prealgebra",
+"level": 5,
+"answer": 15,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 271.75,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/432",
+"subject": "prealgebra",
+"level": 2,
+"answer": 5,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 400.75,
+"split": "test"
+},
+{
+"problem_id": "train/prealgebra/435",
+"subject": "prealgebra",
+"level": 2,
+"answer": 399,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 252.5,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/438",
+"subject": "prealgebra",
+"level": 3,
+"answer": 24,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 248.0,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/442",
+"subject": "prealgebra",
+"level": 1,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 229.0,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/466",
+"subject": "prealgebra",
+"level": 2,
+"answer": 27,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 175.0,
+"split": "val"
+},
+{
+"problem_id": "train/prealgebra/480",
+"subject": "prealgebra",
+"level": 3,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 418.0,
+"split": "val"
+},
+{
+"problem_id": "train/prealgebra/483",
+"subject": "prealgebra",
+"level": 3,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 196.5,
+"split": "val"
+},
+{
+"problem_id": "train/prealgebra/493",
+"subject": "prealgebra",
+"level": 4,
+"answer": 19,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 320.75,
+"split": "test"
+},
+{
+"problem_id": "train/prealgebra/494",
+"subject": "prealgebra",
+"level": 3,
+"answer": 10,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 387.25,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/497",
+"subject": "prealgebra",
+"level": 4,
+"answer": 35,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 630.0,
+"split": "val"
+},
+{
+"problem_id": "train/prealgebra/501",
+"subject": "prealgebra",
+"level": 2,
+"answer": 120,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 299.5,
+"split": "test"
+},
+{
+"problem_id": "train/prealgebra/505",
+"subject": "prealgebra",
+"level": 5,
+"answer": 2652,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 236.0,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/528",
+"subject": "prealgebra",
+"level": 4,
+"answer": -10,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 281.75,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/534",
+"subject": "prealgebra",
+"level": 1,
+"answer": 14,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 293.25,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/551",
+"subject": "prealgebra",
+"level": 2,
+"answer": 72,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 365.0,
+"split": "test"
+},
+{
+"problem_id": "train/prealgebra/560",
+"subject": "prealgebra",
+"level": 2,
+"answer": 42,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 697.75,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/561",
+"subject": "prealgebra",
+"level": 4,
+"answer": 45,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 329.5,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/570",
+"subject": "prealgebra",
+"level": 4,
+"answer": 18,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 441.25,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/573",
+"subject": "prealgebra",
+"level": 2,
+"answer": 28,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 210.5,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/585",
+"subject": "prealgebra",
+"level": 1,
+"answer": 9,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 283.0,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/591",
+"subject": "prealgebra",
+"level": 3,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 498.75,
+"split": "test"
+},
+{
+"problem_id": "train/prealgebra/623",
+"subject": "prealgebra",
+"level": 4,
+"answer": 18,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 368.25,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/63",
+"subject": "prealgebra",
+"level": 2,
+"answer": 7,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 342.25,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/655",
+"subject": "prealgebra",
+"level": 2,
+"answer": 60,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 369.5,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/656",
+"subject": "prealgebra",
+"level": 5,
+"answer": 71,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 423.25,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/678",
+"subject": "prealgebra",
+"level": 5,
+"answer": 588,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 588.0,
+"split": "test"
+},
+{
+"problem_id": "train/prealgebra/684",
+"subject": "prealgebra",
+"level": 5,
+"answer": 20,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 461.0,
+"split": "val"
+},
+{
+"problem_id": "train/prealgebra/687",
+"subject": "prealgebra",
+"level": 2,
+"answer": 120,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 325.5,
+"split": "test"
+},
+{
+"problem_id": "train/prealgebra/692",
+"subject": "prealgebra",
+"level": 2,
+"answer": 23,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 257.25,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/703",
+"subject": "prealgebra",
+"level": 3,
+"answer": 24,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 345.0,
+"split": "val"
+},
+{
+"problem_id": "train/prealgebra/727",
+"subject": "prealgebra",
+"level": 2,
+"answer": 5,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 295.75,
+"split": "test"
+},
+{
+"problem_id": "train/prealgebra/743",
+"subject": "prealgebra",
+"level": 2,
+"answer": 171,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 303.75,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/747",
+"subject": "prealgebra",
+"level": 1,
+"answer": 34,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 267.0,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/753",
+"subject": "prealgebra",
+"level": 5,
+"answer": 18,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 406.0,
+"split": "test"
+},
+{
+"problem_id": "train/prealgebra/765",
+"subject": "prealgebra",
+"level": 4,
+"answer": 5,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 399.5,
+"split": "val"
+},
+{
+"problem_id": "train/prealgebra/783",
+"subject": "prealgebra",
+"level": 1,
+"answer": 24,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 184.75,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/792",
+"subject": "prealgebra",
+"level": 4,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 441.5,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/815",
+"subject": "prealgebra",
+"level": 3,
+"answer": 90,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 255.25,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/82",
+"subject": "prealgebra",
+"level": 1,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 377.0,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/844",
+"subject": "prealgebra",
+"level": 4,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 445.5,
+"split": "val"
+},
+{
+"problem_id": "train/prealgebra/849",
+"subject": "prealgebra",
+"level": 2,
+"answer": 30,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 379.0,
+"split": "test"
+},
+{
+"problem_id": "train/prealgebra/851",
+"subject": "prealgebra",
+"level": 2,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 302.0,
+"split": "test"
+},
+{
+"problem_id": "train/prealgebra/853",
+"subject": "prealgebra",
+"level": 2,
+"answer": 16,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 318.25,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/881",
+"subject": "prealgebra",
+"level": 3,
+"answer": 12,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 558.5,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/886",
+"subject": "prealgebra",
+"level": 5,
+"answer": 13,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 297.75,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/89",
+"subject": "prealgebra",
+"level": 1,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 195.25,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/890",
+"subject": "prealgebra",
+"level": 5,
+"answer": 329,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 315.5,
+"split": "val"
+},
+{
+"problem_id": "train/prealgebra/892",
+"subject": "prealgebra",
+"level": 4,
+"answer": 16,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 403.25,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/893",
+"subject": "prealgebra",
+"level": 2,
+"answer": 48,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 429.75,
+"split": "val"
+},
+{
+"problem_id": "train/prealgebra/911",
+"subject": "prealgebra",
+"level": 2,
+"answer": 81,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 192.5,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/923",
+"subject": "prealgebra",
+"level": 4,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 276.0,
+"split": "test"
+},
+{
+"problem_id": "train/prealgebra/936",
+"subject": "prealgebra",
+"level": 4,
+"answer": 1001,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 564.5,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/952",
+"subject": "prealgebra",
+"level": 2,
+"answer": 4,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 363.25,
+"split": "test"
+},
+{
+"problem_id": "train/prealgebra/960",
+"subject": "prealgebra",
+"level": 5,
+"answer": 27,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 328.0,
+"split": "val"
+},
+{
+"problem_id": "train/prealgebra/962",
+"subject": "prealgebra",
+"level": 2,
+"answer": -3,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 259.0,
+"split": "test"
+},
+{
+"problem_id": "train/prealgebra/977",
+"subject": "prealgebra",
+"level": 2,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 299.25,
+"split": "train"
+},
+{
+"problem_id": "train/prealgebra/986",
+"subject": "prealgebra",
+"level": 1,
+"answer": 25,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 228.25,
+"split": "train"
+},
+{
+"problem_id": "train/precalculus/102",
+"subject": "precalculus",
+"level": 2,
+"answer": 9,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 646.25,
+"split": "train"
+},
+{
+"problem_id": "train/precalculus/108",
+"subject": "precalculus",
+"level": 4,
+"answer": -23,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 824.25,
+"split": "test"
+},
+{
+"problem_id": "train/precalculus/125",
+"subject": "precalculus",
+"level": 2,
+"answer": 0,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 1024.0,
+"split": "train"
+},
+{
+"problem_id": "train/precalculus/165",
+"subject": "precalculus",
+"level": 2,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 690.25,
+"split": "test"
+},
+{
+"problem_id": "train/precalculus/192",
+"subject": "precalculus",
+"level": 3,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 956.0,
+"split": "train"
+},
+{
+"problem_id": "train/precalculus/210",
+"subject": "precalculus",
+"level": 2,
+"answer": 0,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 779.5,
+"split": "val"
+},
+{
+"problem_id": "train/precalculus/256",
+"subject": "precalculus",
+"level": 1,
+"answer": -48,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 435.75,
+"split": "train"
+},
+{
+"problem_id": "train/precalculus/260",
+"subject": "precalculus",
+"level": 1,
+"answer": -27,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 633.0,
+"split": "train"
+},
+{
+"problem_id": "train/precalculus/266",
+"subject": "precalculus",
+"level": 4,
+"answer": 222,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 991.0,
+"split": "train"
+},
+{
+"problem_id": "train/precalculus/277",
+"subject": "precalculus",
+"level": 4,
+"answer": 12,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 827.5,
+"split": "test"
+},
+{
+"problem_id": "train/precalculus/320",
+"subject": "precalculus",
+"level": 2,
+"answer": 23,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 438.25,
+"split": "test"
+},
+{
+"problem_id": "train/precalculus/322",
+"subject": "precalculus",
+"level": 1,
+"answer": 101,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 351.25,
+"split": "test"
+},
+{
+"problem_id": "train/precalculus/337",
+"subject": "precalculus",
+"level": 2,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 935.0,
+"split": "train"
+},
+{
+"problem_id": "train/precalculus/342",
+"subject": "precalculus",
+"level": 4,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 832.0,
+"split": "train"
+},
+{
+"problem_id": "train/precalculus/353",
+"subject": "precalculus",
+"level": 2,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 623.25,
+"split": "test"
+},
+{
+"problem_id": "train/precalculus/361",
+"subject": "precalculus",
+"level": 2,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 939.75,
+"split": "train"
+},
+{
+"problem_id": "train/precalculus/375",
+"subject": "precalculus",
+"level": 5,
+"answer": 42,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 1024.0,
+"split": "train"
+},
+{
+"problem_id": "train/precalculus/39",
+"subject": "precalculus",
+"level": 3,
+"answer": 16,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 953.75,
+"split": "val"
+},
+{
+"problem_id": "train/precalculus/391",
+"subject": "precalculus",
+"level": 5,
+"answer": 2047,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 544.25,
+"split": "train"
+},
+{
+"problem_id": "train/precalculus/41",
+"subject": "precalculus",
+"level": 4,
+"answer": 6,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 1024.0,
+"split": "train"
+},
+{
+"problem_id": "train/precalculus/42",
+"subject": "precalculus",
+"level": 4,
+"answer": 8,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 739.75,
+"split": "train"
+},
+{
+"problem_id": "train/precalculus/432",
+"subject": "precalculus",
+"level": 3,
+"answer": 30,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 831.0,
+"split": "train"
+},
+{
+"problem_id": "train/precalculus/451",
+"subject": "precalculus",
+"level": 3,
+"answer": 0,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 926.75,
+"split": "val"
+},
+{
+"problem_id": "train/precalculus/46",
+"subject": "precalculus",
+"level": 1,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 336.0,
+"split": "train"
+},
+{
+"problem_id": "train/precalculus/481",
+"subject": "precalculus",
+"level": 4,
+"answer": 80,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 721.75,
+"split": "train"
+},
+{
+"problem_id": "train/precalculus/505",
+"subject": "precalculus",
+"level": 3,
+"answer": 7,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 1024.0,
+"split": "train"
+},
+{
+"problem_id": "train/precalculus/517",
+"subject": "precalculus",
+"level": 4,
+"answer": 2,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 480.5,
+"split": "train"
+},
+{
+"problem_id": "train/precalculus/560",
+"subject": "precalculus",
+"level": 3,
+"answer": 5,
+"n_attempts": 4,
+"n_correct": 4,
+"mean_tokens": 740.75,
+"split": "val"
+},
+{
+"problem_id": "train/precalculus/576",
+"subject": "precalculus",
+"level": 5,
+"answer": 1,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 572.5,
+"split": "train"
+},
+{
+"problem_id": "train/precalculus/658",
+"subject": "precalculus",
+"level": 3,
+"answer": 7,
+"n_attempts": 4,
+"n_correct": 2,
+"mean_tokens": 852.25,
+"split": "test"
+},
+{
+"problem_id": "train/precalculus/665",
+"subject": "precalculus",
+"level": 5,
+"answer": 300,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 631.75,
+"split": "val"
+},
+{
+"problem_id": "train/precalculus/668",
+"subject": "precalculus",
+"level": 2,
+"answer": -64,
+"n_attempts": 4,
+"n_correct": 1,
+"mean_tokens": 336.25,
+"split": "train"
+},
+{
+"problem_id": "train/precalculus/685",
+"subject": "precalculus",
+"level": 3,
+"answer": 100,
+"n_attempts": 4,
+"n_correct": 0,
+"mean_tokens": 658.25,
+"split": "train"
+},
+{
+"problem_id": "train/precalculus/743",
+"subject": "precalculus",
+"level": 2,
+"answer": 3,
+"n_attempts": 4,
+"n_correct": 3,
+"mean_tokens": 748.5,
+"split": "train"
+}
+]

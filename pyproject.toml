@@ -1,0 +1,25 @@
+[project]
+name = "hardmode"
+version = "0.1.0"
+description = "What happens when you convince a small LLM that a maths problem is hard? Steering along the difficulty direction found by hunch."
+requires-python = ">=3.11"
+dependencies = [
+    "hunch @ git+https://github.com/suhaanm/hunch@fa7d68e",
+    "mlx>=0.32",
+    "mlx-lm>=0.32",
+    "numpy",
+    "scikit-learn",
+    "matplotlib",
+    "pyarrow",
+    "huggingface_hub",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["hardmode"]

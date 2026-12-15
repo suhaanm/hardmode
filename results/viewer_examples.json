@@ -1,0 +1,22 @@
+[
+ {
+  "title": "Turned towards hard (+4), a right answer goes wrong",
+  "problem": "For complex numbers $z$, let \\[f(z) = \\left\\{\n\\begin{array}{cl}\nz^{2}&\\text{ if "
+ },
+ {
+  "title": "Turned towards easy (\u22124), a right answer goes wrong",
+  "problem": "If $a$ and $b$ are the solutions to the equation $x^{2} - 5x + 9= 0$, what is th"
+ },
+ {
+  "title": "Turned towards hard (+4), it stops to check its work",
+  "problem": "The sum of three consecutive integers is 27. What is the product of the integers"
+ },
+ {
+  "title": "Less often, a small push towards hard (+2) fixes a wrong answer",
+  "problem": "If $P(x) = 4+2\\sqrt{x+2}$ and $G(x) = 4-3x$, then what is the largest constant $"
+ },
+ {
+  "title": "Less often, a small push towards easy (\u22122) fixes a wrong answer",
+  "problem": "How many different values are represented by the following quantities? $$3^{-2},"
+ }
+]

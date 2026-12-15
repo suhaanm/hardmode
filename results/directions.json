@@ -1,0 +1,348 @@
+{
+ "n_hard_train": 167,
+ "n_easy_train": 231,
+ "layers": {
+  "1": {
+   "norm_plain": 0.7575057148933411,
+   "norm_strat": 0.5140805530178433,
+   "cos_plain_strat": 0.7456718634326432,
+   "mean_state_norm": 13.39464282989502,
+   "strata_used": 21,
+   "val_auroc_plain": 0.6780428042804281,
+   "test_auroc_plain": 0.6632518218623482,
+   "val_auroc_strat": 0.7075457545754575,
+   "test_auroc_strat": 0.7020145748987854
+  },
+  "2": {
+   "norm_plain": 1.0691487789154053,
+   "norm_strat": 0.7080152526881667,
+   "cos_plain_strat": 0.8266415577443288,
+   "mean_state_norm": 17.70881462097168,
+   "strata_used": 21,
+   "val_auroc_plain": 0.6935943594359437,
+   "test_auroc_plain": 0.6857684210526316,
+   "val_auroc_strat": 0.7120712071207121,
+   "test_auroc_strat": 0.7075854251012146
+  },
+  "3": {
+   "norm_plain": 1.4235022068023682,
+   "norm_strat": 0.9432845980034945,
+   "cos_plain_strat": 0.8527620133410384,
+   "mean_state_norm": 21.703773498535156,
+   "strata_used": 21,
+   "val_auroc_plain": 0.7166466646664668,
+   "test_auroc_plain": 0.700408097165992,
+   "val_auroc_strat": 0.7178217821782179,
+   "test_auroc_strat": 0.7081295546558705
+  },
+  "4": {
+   "norm_plain": 2.197507619857788,
+   "norm_strat": 1.2733587536761781,
+   "cos_plain_strat": 0.7646472440670333,
+   "mean_state_norm": 26.8042049407959,
+   "strata_used": 21,
+   "val_auroc_plain": 0.714946494649465,
+   "test_auroc_plain": 0.6962623481781378,
+   "val_auroc_strat": 0.7385238523852385,
+   "test_auroc_strat": 0.7252048582995951
+  },
+  "5": {
+   "norm_plain": 2.300784111022949,
+   "norm_strat": 1.3463321312915435,
+   "cos_plain_strat": 0.7743644793630732,
+   "mean_state_norm": 27.860157012939453,
+   "strata_used": 21,
+   "val_auroc_plain": 0.706995699569957,
+   "test_auroc_plain": 0.6934898785425101,
+   "val_auroc_strat": 0.7371237123712372,
+   "test_auroc_strat": 0.7268372469635627
+  },
+  "6": {
+   "norm_plain": 3.0798959732055664,
+   "norm_strat": 1.5808737457126283,
+   "cos_plain_strat": 0.8347856152181135,
+   "mean_state_norm": 34.13025665283203,
+   "strata_used": 21,
+   "val_auroc_plain": 0.7215221522152215,
+   "test_auroc_plain": 0.7215514170040487,
+   "val_auroc_strat": 0.7363486348634863,
+   "test_auroc_strat": 0.7267595141700405
+  },
+  "7": {
+   "norm_plain": 4.340726375579834,
+   "norm_strat": 1.971917482120901,
+   "cos_plain_strat": 0.9061591628324329,
+   "mean_state_norm": 36.842716217041016,
+   "strata_used": 21,
+   "val_auroc_plain": 0.721897189718972,
+   "test_auroc_plain": 0.7228987854251012,
+   "val_auroc_strat": 0.7264226422642266,
+   "test_auroc_strat": 0.7252825910931173
+  },
+  "8": {
+   "norm_plain": 4.460299968719482,
+   "norm_strat": 2.094333956819174,
+   "cos_plain_strat": 0.9105391072960349,
+   "mean_state_norm": 35.4350700378418,
+   "strata_used": 21,
+   "val_auroc_plain": 0.7204220422042205,
+   "test_auroc_plain": 0.7265263157894737,
+   "val_auroc_strat": 0.7245974597459748,
+   "test_auroc_strat": 0.7271740890688259
+  },
+  "9": {
+   "norm_plain": 4.511180400848389,
+   "norm_strat": 2.1572432224194813,
+   "cos_plain_strat": 0.9200711794743204,
+   "mean_state_norm": 33.94789505004883,
+   "strata_used": 21,
+   "val_auroc_plain": 0.7246474647464747,
+   "test_auroc_plain": 0.7378753036437247,
+   "val_auroc_strat": 0.7291979197919793,
+   "test_auroc_strat": 0.7379789473684211
+  },
+  "10": {
+   "norm_plain": 4.288766860961914,
+   "norm_strat": 2.120777988524101,
+   "cos_plain_strat": 0.9040443758884588,
+   "mean_state_norm": 34.957244873046875,
+   "strata_used": 21,
+   "val_auroc_plain": 0.7225472547254725,
+   "test_auroc_plain": 0.7368906882591093,
+   "val_auroc_strat": 0.7243474347434744,
+   "test_auroc_strat": 0.7333408906882591
+  },
+  "11": {
+   "norm_plain": 4.188838481903076,
+   "norm_strat": 2.0876794524003093,
+   "cos_plain_strat": 0.871884608364866,
+   "mean_state_norm": 37.593177795410156,
+   "strata_used": 21,
+   "val_auroc_plain": 0.7331983198319831,
+   "test_auroc_plain": 0.7435497975708503,
+   "val_auroc_strat": 0.7344484448444846,
+   "test_auroc_strat": 0.7358801619433198
+  },
+  "12": {
+   "norm_plain": 4.2712578773498535,
+   "norm_strat": 2.140410270460278,
+   "cos_plain_strat": 0.8627895921951978,
+   "mean_state_norm": 40.37800598144531,
+   "strata_used": 21,
+   "val_auroc_plain": 0.7475997599759978,
+   "test_auroc_plain": 0.7585522267206478,
+   "val_auroc_strat": 0.7469746974697471,
+   "test_auroc_strat": 0.7503125506072873
+  },
+  "13": {
+   "norm_plain": 4.295839309692383,
+   "norm_strat": 2.19206470757899,
+   "cos_plain_strat": 0.8532432388531435,
+   "mean_state_norm": 42.081729888916016,
+   "strata_used": 21,
+   "val_auroc_plain": 0.7569756975697569,
+   "test_auroc_plain": 0.7618947368421053,
+   "val_auroc_strat": 0.7520502050205021,
+   "test_auroc_strat": 0.7564016194331983
+  },
+  "14": {
+   "norm_plain": 4.585354804992676,
+   "norm_strat": 2.3542016163432673,
+   "cos_plain_strat": 0.8315383971569824,
+   "mean_state_norm": 43.87849807739258,
+   "strata_used": 21,
+   "val_auroc_plain": 0.7672517251725173,
+   "test_auroc_plain": 0.7700048582995952,
+   "val_auroc_strat": 0.7612261226122612,
+   "test_auroc_strat": 0.7662736842105264
+  },
+  "15": {
+   "norm_plain": 4.761681079864502,
+   "norm_strat": 2.389008535840489,
+   "cos_plain_strat": 0.8395828449595225,
+   "mean_state_norm": 51.38718032836914,
+   "strata_used": 21,
+   "val_auroc_plain": 0.7718771877187718,
+   "test_auroc_plain": 0.7722591093117409,
+   "val_auroc_strat": 0.7692269226922692,
+   "test_auroc_strat": 0.771714979757085
+  },
+  "16": {
+   "norm_plain": 5.637243270874023,
+   "norm_strat": 3.3372897333600875,
+   "cos_plain_strat": 0.829481933229046,
+   "mean_state_norm": 49.915184020996094,
+   "strata_used": 21,
+   "val_auroc_plain": 0.8096559655965597,
+   "test_auroc_plain": 0.8224485829959515,
+   "val_auroc_strat": 0.8036303630363035,
+   "test_auroc_strat": 0.8173182186234819
+  },
+  "17": {
+   "norm_plain": 6.54708194732666,
+   "norm_strat": 4.076133127677752,
+   "cos_plain_strat": 0.7995987843149337,
+   "mean_state_norm": 54.236785888671875,
+   "strata_used": 21,
+   "val_auroc_plain": 0.8138063806380638,
+   "test_auroc_plain": 0.8230445344129554,
+   "val_auroc_strat": 0.8047804780478048,
+   "test_auroc_strat": 0.8132502024291498
+  },
+  "18": {
+   "norm_plain": 7.101199626922607,
+   "norm_strat": 4.377638480347756,
+   "cos_plain_strat": 0.7916032688790017,
+   "mean_state_norm": 55.16865921020508,
+   "strata_used": 21,
+   "val_auroc_plain": 0.8163316331633164,
+   "test_auroc_plain": 0.8301441295546559,
+   "val_auroc_strat": 0.8036053605360536,
+   "test_auroc_strat": 0.8203757085020243
+  },
+  "19": {
+   "norm_plain": 8.271815299987793,
+   "norm_strat": 5.326454355590662,
+   "cos_plain_strat": 0.8120184513743085,
+   "mean_state_norm": 62.177005767822266,
+   "strata_used": 21,
+   "val_auroc_plain": 0.8183318331833185,
+   "test_auroc_plain": 0.8327352226720648,
+   "val_auroc_strat": 0.8015051505150516,
+   "test_auroc_strat": 0.8180437246963563
+  },
+  "20": {
+   "norm_plain": 9.439087867736816,
+   "norm_strat": 6.0163027461093,
+   "cos_plain_strat": 0.8359799632530001,
+   "mean_state_norm": 73.45470428466797,
+   "strata_used": 21,
+   "val_auroc_plain": 0.8127312731273127,
+   "test_auroc_plain": 0.8314914979757085,
+   "val_auroc_strat": 0.7986548654865486,
+   "test_auroc_strat": 0.8194947368421053
+  },
+  "21": {
+   "norm_plain": 11.213603973388672,
+   "norm_strat": 7.516729107415573,
+   "cos_plain_strat": 0.8050227011078072,
+   "mean_state_norm": 83.91964721679688,
+   "strata_used": 21,
+   "val_auroc_plain": 0.8183318331833184,
+   "test_auroc_plain": 0.8351190283400811,
+   "val_auroc_strat": 0.7963046304630463,
+   "test_auroc_strat": 0.8087935222672065
+  },
+  "22": {
+   "norm_plain": 14.382084846496582,
+   "norm_strat": 9.277350133110946,
+   "cos_plain_strat": 0.7983299091857201,
+   "mean_state_norm": 100.97842407226562,
+   "strata_used": 21,
+   "val_auroc_plain": 0.8061056105610562,
+   "test_auroc_plain": 0.8210493927125506,
+   "val_auroc_strat": 0.7925292529252925,
+   "test_auroc_strat": 0.8069538461538461
+  },
+  "23": {
+   "norm_plain": 17.03890037536621,
+   "norm_strat": 10.982421709184061,
+   "cos_plain_strat": 0.7707274930165753,
+   "mean_state_norm": 121.84722900390625,
+   "strata_used": 21,
+   "val_auroc_plain": 0.801005100510051,
+   "test_auroc_plain": 0.8191319838056681,
+   "val_auroc_strat": 0.7871287128712872,
+   "test_auroc_strat": 0.8003206477732794
+  },
+  "24": {
+   "norm_plain": 19.277830123901367,
+   "norm_strat": 12.37769901744985,
+   "cos_plain_strat": 0.758045273173564,
+   "mean_state_norm": 146.07984924316406,
+   "strata_used": 21,
+   "val_auroc_plain": 0.7966046604660466,
+   "test_auroc_plain": 0.8088712550607288,
+   "val_auroc_strat": 0.7832283228322833,
+   "test_auroc_strat": 0.7922364372469636
+  },
+  "25": {
+   "norm_plain": 22.34762954711914,
+   "norm_strat": 14.403265944533503,
+   "cos_plain_strat": 0.7413323524337309,
+   "mean_state_norm": 166.3096160888672,
+   "strata_used": 21,
+   "val_auroc_plain": 0.7948294829482949,
+   "test_auroc_plain": 0.8053991902834008,
+   "val_auroc_strat": 0.77995299529953,
+   "test_auroc_strat": 0.7878834008097166
+  },
+  "26": {
+   "norm_plain": 24.487686157226562,
+   "norm_strat": 15.90394132946895,
+   "cos_plain_strat": 0.7377092638166336,
+   "mean_state_norm": 195.88951110839844,
+   "strata_used": 21,
+   "val_auroc_plain": 0.7917541754175417,
+   "test_auroc_plain": 0.8006574898785426,
+   "val_auroc_strat": 0.7731023102310232,
+   "test_auroc_strat": 0.769097975708502
+  },
+  "27": {
+   "norm_plain": 26.985021591186523,
+   "norm_strat": 17.317005351091677,
+   "cos_plain_strat": 0.7243199772110455,
+   "mean_state_norm": 254.04551696777344,
+   "strata_used": 21,
+   "val_auroc_plain": 0.7917041704170418,
+   "test_auroc_plain": 0.7986882591093116,
+   "val_auroc_strat": 0.7707520752075209,
+   "test_auroc_strat": 0.7632939271255061
+  },
+  "28": {
+   "norm_plain": 32.49202346801758,
+   "norm_strat": 20.63181146677267,
+   "cos_plain_strat": 0.7536821110754771,
+   "mean_state_norm": 193.67373657226562,
+   "strata_used": 21,
+   "val_auroc_plain": 0.7875037503750375,
+   "test_auroc_plain": 0.7971336032388666,
+   "val_auroc_strat": 0.7783278327832783,
+   "test_auroc_strat": 0.7796178137651821
+  }
+ },
+ "chosen_layer": 17,
+ "chosen": {
+  "norm_plain": 6.54708194732666,
+  "norm_strat": 4.076133127677752,
+  "cos_plain_strat": 0.7995987843149337,
+  "mean_state_norm": 54.236785888671875,
+  "strata_used": 21,
+  "val_auroc_plain": 0.8138063806380638,
+  "test_auroc_plain": 0.8230445344129554,
+  "val_auroc_strat": 0.8047804780478048,
+  "test_auroc_strat": 0.8132502024291498
+ },
+ "random_candidates_tried": 9,
+ "random_cos_with_v": [
+  4.255806720829824e-17,
+  6.809290753327719e-18,
+  -1.7533923689818873e-16
+ ],
+ "random_train_auroc": [
+  0.4923878826316738,
+  0.530298331858851,
+  0.4795013045836172
+ ],
+ "random_val_auroc": [
+  0.5163016301630163,
+  0.5771827182718272,
+  0.42756775677567754
+ ],
+ "readout": {
+  "layer": 24,
+  "C": 0.001,
+  "val_auroc": 0.8114311431143115,
+  "test_auroc": 0.8519611336032389
+ }
+}
